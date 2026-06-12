@@ -95,6 +95,7 @@ code {
 
 .nav-links a,
 .theme-toggle,
+.language-toggle,
 .menu-toggle {
   border: 0;
   background: transparent;
@@ -109,12 +110,25 @@ code {
 
 .nav-links a:hover,
 .theme-toggle:hover,
+.language-toggle:hover,
 .menu-toggle:hover {
   color: var(--text);
   background: var(--surface-2);
 }
 
 .menu-toggle { display: none; font-size: 1.1rem; }
+
+.language-toggle {
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 78%, var(--surface-2));
+  color: var(--text);
+  min-width: 4.8rem;
+}
+
+.language-toggle[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--brand) 45%, var(--line));
+  color: var(--brand);
+}
 
 .section-shell {
   width: min(1180px, calc(100% - 2rem));
@@ -380,7 +394,7 @@ code {
     box-shadow: var(--shadow);
   }
   .nav-links.open { display: flex; }
-  .nav-links a, .theme-toggle { text-align: left; }
+  .nav-links a, .theme-toggle, .language-toggle { text-align: left; }
   .hero,
   .intro-grid,
   .project-card,
