@@ -1,453 +1,830 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Nguyen Ngoc Bao's AI-assisted Frontend / Web Builder portfolio: three deployed websites with live URLs, project-specific GitHub repositories, detailed website-building processes, AI-assisted workflow, UI/UX, planning, Git/GitHub, testing, and deployment." />
-  <title>Nguyen Ngoc Bao | AI-assisted Frontend / Web Builder Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio của Nguyễn Ngọc Bảo — AI Product Builder: Rapid Prototyping (Vibe Coding), Thiết kế AI Agent & Workflow, PO Support và Phát triển sản phẩm số thực tế."
+  />
+  <meta property="og:title" content="Nguyễn Ngọc Bảo | AI Product Builder Portfolio" />
+  <meta
+    property="og:description"
+    content="Biến insight người dùng thành sản phẩm AI chạy thật — từ System Prompt, UX Flow đến MVP hoàn chỉnh."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nguyen-ngoc-bao-portfolio.vercel.app" />
+  <meta property="og:image" content="https://nguyen-ngoc-bao-portfolio.vercel.app/assets/biology-live-ai.png" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23214ce0'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='monospace' font-weight='700' font-size='26'%3ENB%3C/text%3E%3C/svg%3E"
+  />
+  <title>Nguyễn Ngọc Bảo | AI Product Builder Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
   <header class="site-header">
-    <a href="#top" class="brand" aria-label="Back to top">
-      <span class="brand-mark">B</span>
-      <span>Nguyen Ngoc Bao</span>
-    </a>
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Về đầu trang">
+        <span class="brand-mark">NB</span>
+        <div class="brand-text">
+          <span class="brand-name">Nguyễn Ngọc Bảo</span>
+          <span class="brand-role" data-i18n="nav.role">AI Product Builder</span>
+        </div>
+      </a>
 
-    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="main-nav" aria-label="Điều hướng chính">
+        <a href="#capabilities" data-i18n="nav.capabilities">Năng lực lõi</a>
+        <a href="#products" data-i18n="nav.products">Sản phẩm Live</a>
+        <a href="#experience" data-i18n="nav.experience">Kinh nghiệm</a>
+        <a href="#workflow" data-i18n="nav.workflow">Quy trình Build</a>
+        <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
 
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#ai-workflow">AI Workflow</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <button class="language-toggle" type="button" aria-label="Switch language" aria-pressed="false">EN / VI</button>
-      <button class="theme-toggle" type="button" aria-label="Switch light or dark mode">◐</button>
-    </nav>
+      <div class="header-controls">
+        <button
+          class="lang-switch"
+          type="button"
+          id="lang-toggle"
+          aria-label="Chuyển ngôn ngữ Việt / Anh"
+        >
+          <span class="lang-opt active" data-lang-pill="vi">VI</span>
+          <span class="lang-opt" data-lang-pill="en">EN</span>
+        </button>
+
+        <button
+          class="icon-btn"
+          type="button"
+          id="theme-toggle"
+          aria-label="Đổi giao diện Sáng / Tối"
+          title="Sáng / Tối"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          class="btn btn-sm btn-primary header-cta"
+          href="#contact"
+          data-i18n="nav.hire"
+        >Trao đổi ngay</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menu-toggle"
+          aria-label="Mở menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
   <main id="top">
-    <section class="hero section-shell">
-      <div class="hero-content">
-        <p class="eyebrow">AI-assisted Frontend / Web Builder</p>
-        <h1>AI-assisted Frontend / Web Builder</h1>
-        <p class="hero-lead">
-          With a background in Educational Technology, I focus on digital learning experience design, multimedia communication, and basic web development. This portfolio is not only a collection of links. It explains how I planned, designed, developed, tested, and deployed each website, and how I used AI tools to speed up the process while still making my own product, UI/UX, content, and technical decisions.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">View Websites</a>
-          <a class="btn secondary" href="#ai-workflow">See My Build Process</a>
-          <a class="btn ghost" href="tel:0975457725">Call: 0975457725</a>
+    <!-- ================= HERO ================= -->
+    <section class="hero container">
+      <div class="hero-main reveal">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span data-i18n="hero.badge">Sẵn sàng Full-time tại Hà Nội · AI Builder / AI Product Builder</span>
         </div>
-        <div class="requirement-strip" aria-label="Portfolio requirement summary">
-          <span>✓ 3 live websites</span>
-          <span>✓ Project URLs</span>
-          <span>✓ GitHub repositories</span>
-          <span>✓ AI + UI/UX + Planning</span>
+
+        <h1 class="hero-title" data-i18n="hero.title">
+          Biến insight người dùng thành <span class="text-gradient">sản phẩm AI chạy thật</span> — từ System Prompt, UX Flow đến MVP hoàn chỉnh.
+        </h1>
+
+        <p class="hero-lead" data-i18n="hero.lead">
+          Mình là <strong>Product-minded AI Builder</strong> với 1 năm kinh nghiệm thực chiến giao thoa giữa <strong>Thiết kế Hội thoại &amp; PO Support cho AI Agent</strong> (3 thiết bị tiêu dùng thông minh tại Massko), <strong>Vibe Coding &amp; Web Development</strong> và <strong>Sản xuất Nội dung / Trải nghiệm Tương tác</strong>. Mình dùng AI làm đòn bẩy tốc độ cao nhưng luôn làm chủ logic sản phẩm, chất lượng code và cảm xúc người dùng cuối.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products" data-i18n="hero.ctaPrimary">Khám phá Sản phẩm Đã Ship ↓</a>
+          <a class="btn btn-secondary" href="#massko-case" data-i18n="hero.ctaExp">Case AI Agent @ Massko</a>
+          <a
+            class="btn btn-ghost"
+            href="assets/Nguyen-Ngoc-Bao-AI-Builder-CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="hero.ctaCv"
+          >Xem CV (PDF) ↗</a>
+        </div>
+
+        <div class="stack-strip" aria-label="Công cụ AI và phát triển sản phẩm">
+          <span class="stack-label" data-i18n="hero.stackLabel">AI BUILDER TOOLKIT</span>
+          <div class="stack-pills">
+            <span>Claude Code</span>
+            <span>Cursor</span>
+            <span>Google Antigravity</span>
+            <span>OpenAI Codex</span>
+            <span>n8n · Mausbot</span>
+            <span>Gemini API</span>
+            <span>React · Node · SQL</span>
+            <span>Figma · Canva · Notion</span>
+          </div>
         </div>
       </div>
 
-      <aside class="profile-card" aria-label="Personal information">
-        <div class="photo-frame">
-          <img src="assets/profile.png" alt="Profile photo area for Nguyen Ngoc Bao" />
+      <aside class="hero-card reveal" aria-label="Hồ sơ tóm tắt Nguyễn Ngọc Bảo">
+        <div class="profile-top">
+          <div class="avatar-wrap">
+            <img src="assets/profile.jpg" alt="Chân dung minh họa Nguyễn Ngọc Bảo" loading="eager" />
+          </div>
+          <div class="profile-meta">
+            <span class="mono-tag">BUILDER PROFILE</span>
+            <h2>Nguyễn Ngọc Bảo</h2>
+            <p data-i18n="profile.subtitle">AI Product Builder · Rapid Prototyping &amp; Agent UX</p>
+            <div class="lang-badges">
+              <span>🇬🇧 English B2 (Aptis)</span>
+              <span>🇨🇳 HSK 4 &amp; HSKK</span>
+            </div>
+          </div>
         </div>
-        <div>
-          <h2>Nguyen Ngoc Bao</h2>
-          <p>AI-assisted Frontend / Web Builder / Educational Technology Graduate</p>
+
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <strong>3 AI Devices</strong>
+            <span data-i18n="metric.m1">PO Support &amp; thiết kế Agent UX (2 thiết bị đã ra mắt thương mại)</span>
+          </div>
+          <div class="metric-box">
+            <strong>2 Live MVPs</strong>
+            <span data-i18n="metric.m2">Tự chủ end-to-end từ phân tích bài toán → Vibe Coding → Deploy</span>
+          </div>
+          <div class="metric-box">
+            <strong>1+ Năm</strong>
+            <span data-i18n="metric.m3">Thực chiến AI Conversation Design, Frontend &amp; Nội dung số</span>
+          </div>
+          <div class="metric-box">
+            <strong>Giải Nhì NCKH</strong>
+            <span data-i18n="metric.m4">ĐH Giáo dục – ĐHQGHN · Quản trị CN Giáo dục (GPA 3.3/4)</span>
+          </div>
         </div>
-        <ul class="contact-list compact">
-          <li><strong>Email:</strong> <a href="mailto:nbao8887@gmail.com">nbao8887@gmail.com</a></li>
-          <li><strong>Phone:</strong> <a href="tel:0975457725">0975457725</a></li>
-          <li><strong>Location:</strong> Hanoi, Vietnam</li>
-        </ul>
+
+        <div class="quick-contact-bar">
+          <a href="mailto:nbao8887@gmail.com">nbao8887@gmail.com</a>
+          <span class="dot-sep">·</span>
+          <a href="tel:0975457725">0975 457 725</a>
+          <span class="dot-sep">·</span>
+          <span data-i18n="profile.loc">Hoàng Mai, Hà Nội</span>
+        </div>
       </aside>
     </section>
 
-    <section class="section-shell intro-grid" aria-label="Portfolio positioning">
-      <div class="panel strong-panel">
-        <p class="eyebrow">What this portfolio demonstrates</p>
-        <h2>Not just project links — a clear explanation of how each website was built.</h2>
-        <p>
-          Each project includes a deployed website, a project-specific GitHub repository, a product overview, key features, code structure, my role, the AI-assisted steps, and the manual decisions I made in UI/UX, planning, content structure, testing, Git/GitHub, and deployment.
+    <!-- ================= 3 PILLARS (CAPABILITIES) ================= -->
+    <section id="capabilities" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="cap.eyebrow">GIÁ TRỊ CỐT LÕI MANG ĐẾN ĐỘI NGŨ</span>
+        <h2 data-i18n="cap.title">Ba trụ cột của một AI Generalist mang tư duy Sản phẩm</h2>
+        <p data-i18n="cap.desc">
+          Không chỉ dừng ở viết PRD trên giấy hay gõ prompt rời rạc — mình kết nối bài toán người dùng thật, tốc độ dựng MVP chạy được ngay và khả năng chuẩn hóa hệ thống AI.
         </p>
       </div>
-      <div class="panel checklist-panel">
-        <h3>What recruiters can review</h3>
-        <ul>
-          <li>Open each live website directly in the browser.</li>
-          <li>Review the GitHub repository for each project instead of a general GitHub profile only.</li>
-          <li>Understand how AI was used in requirement analysis, ideation, prompt writing, coding support, debugging, content review, and UX improvement.</li>
-          <li>See the non-AI skills behind the work: UI/UX design, planning, information architecture, content organization, testing, and deployment.</li>
-        </ul>
+
+      <div class="pillars-grid">
+        <article class="pillar-card reveal">
+          <div class="pillar-top">
+            <span class="pillar-num">01</span>
+            <span class="pillar-tag">Idea → Working MVP</span>
+          </div>
+          <h3 data-i18n="cap.p1.title">Rapid Prototyping &amp; Vibe Coding có kiểm soát</h3>
+          <p data-i18n="cap.p1.body">
+            Biến nhanh ý tưởng thành web app, tính năng và landing page chạy thật bằng <strong>Claude Code, Cursor, Google Antigravity, Codex</strong>. Hiểu cấu trúc React/Node/SQL để chủ động review, debug lỗi do AI sinh ra và đảm bảo sản phẩm vận hành ổn định.
+          </p>
+          <ul class="pillar-list">
+            <li data-i18n="cap.p1.b1">Dựng full-stack MVP (UI/UX, Auth, REST API, Database, LLM)</li>
+            <li data-i18n="cap.p1.b2">Đánh giá, kiểm soát code AI &amp; thiết kế fallback khi lỗi API</li>
+            <li data-i18n="cap.p1.b3">Quản lý Git/GitHub, GitLab &amp; deploy thực tế (Vercel, Render, Netlify)</li>
+          </ul>
+        </article>
+
+        <article class="pillar-card featured-pillar reveal">
+          <div class="pillar-top">
+            <span class="pillar-num">02</span>
+            <span class="pillar-tag">Agent UX &amp; Workflows</span>
+          </div>
+          <h3 data-i18n="cap.p2.title">Thiết kế AI Agent, System Prompt &amp; Tự động hóa</h3>
+          <p data-i18n="cap.p2.body">
+            Kinh nghiệm thực chiến thiết kế <strong>luồng hội thoại đa lượt, Persona, cấu trúc bộ nhớ người dùng (User Memory)</strong> và trigger hành động cho thiết bị AI tiêu dùng. Dựng workflow tự động hóa bằng <strong>n8n, Mausbot</strong> và LLM API.
+          </p>
+          <ul class="pillar-list">
+            <li data-i18n="cap.p2.b1">Kiến trúc System Prompt, Intent recognition &amp; Action triggers</li>
+            <li data-i18n="cap.p2.b2">Xây dựng bộ dataset kiểm thử Q&amp;A sát ngôn ngữ tự nhiên đời thực</li>
+            <li data-i18n="cap.p2.b3">Hands-on QA kiểm định chất lượng phản hồi AI trước khi ra mắt</li>
+          </ul>
+        </article>
+
+        <article class="pillar-card reveal">
+          <div class="pillar-top">
+            <span class="pillar-num">03</span>
+            <span class="pillar-tag">Product, Content &amp; Growth</span>
+          </div>
+          <h3 data-i18n="cap.p3.title">Thực thi Sản phẩm, Nội dung số &amp; Thu hút người dùng</h3>
+          <p data-i18n="cap.p3.body">
+            Nghiên cứu nhu cầu người dùng &amp; đối thủ, viết <strong>PRD / User Stories</strong>, rà soát UX đa thiết bị. Kết hợp nền tảng Công nghệ Giáo dục &amp; Truyền thông để sản xuất nội dung đa phương tiện (audio, storytelling, gamification) giữ chân người dùng.
+          </p>
+          <ul class="pillar-list">
+            <li data-i18n="cap.p3.b1">User/Competitor Research, PRD/Backlog &amp; Cross-device UX review</li>
+            <li data-i18n="cap.p3.b2">Sản xuất trải nghiệm Storytelling, Podcast, Gamification &amp; Microcopy</li>
+            <li data-i18n="cap.p3.b3">Đo lường phản hồi, A/B testing &amp; cải tiến dựa trên hành vi thật</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section id="projects" class="section-shell">
-      <div class="section-heading">
-        <p class="eyebrow">Deployed projects</p>
-        <h2>Three real websites with live URLs and GitHub repositories</h2>
-        <p>These are the three main products for portfolio/code review. Each one shows a different part of my website-building process: learning design, interface structure, AI-assisted development, testing, and deployment.</p>
+    <!-- ================= SHIPPED PRODUCTS & CASE STUDIES ================= -->
+    <section id="products" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="prod.eyebrow">SẢN PHẨM LIVE &amp; BÓC TÁCH QUY TRÌNH XÂY DỰNG</span>
+        <h2 data-i18n="prod.title">Sản phẩm tự tay Ship &amp; Hệ thống AI thực chiến</h2>
+        <p data-i18n="prod.desc">
+          Bấm trực tiếp vào các tab trên mỗi thẻ dự án để xem ảnh giao diện thật (click vào ảnh để phóng to toàn màn hình), thử tương tác AI và đọc cách mình kết hợp AI cùng quyết định Product thủ công.
+        </p>
       </div>
 
-      <article id="vocafox" class="project-card featured-project">
-        <div class="project-media">
-          <img src="assets/vocafox.png" alt="Preview image for VocaFox English" />
-        </div>
-        <div class="project-body">
-          <div class="project-topline">
-            <span class="tag-number">Project 01</span>
-            <span class="tag-type">English learning platform</span>
+      <!-- PRODUCT 01: BIOLOGY LEARNING -->
+      <article class="product-showcase reveal" id="project-biology">
+        <div class="showcase-visual">
+          <div class="browser-chrome">
+            <div class="chrome-left">
+              <div class="chrome-dots"><span></span><span></span><span></span></div>
+              <a
+                class="chrome-url"
+                href="https://biology-learning.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Mở trang live"
+              >
+                <span class="live-indicator"></span>biology-learning.onrender.com ↗
+              </a>
+            </div>
+            <div class="media-switcher" role="tablist" aria-label="Chế độ xem BioLearn 10">
+              <button
+                type="button"
+                class="media-tab active"
+                data-media-target="bio-live-ai"
+                data-i18n="prod.bio.viewLiveAi"
+              >App + BiopetAI</button>
+              <button
+                type="button"
+                class="media-tab"
+                data-media-target="bio-screen"
+                data-i18n="prod.bio.viewUi"
+              >Landing UI</button>
+              <button
+                type="button"
+                class="media-tab"
+                data-media-target="bio-agent"
+                data-i18n="prod.bio.viewAi"
+              >Thử Prompt AI</button>
+            </div>
           </div>
-          <h3>VocaFox English</h3>
-          <p class="project-summary">
-            A web platform for Grade 9 students to learn English and prepare for the Grade 10 entrance exam. The product is designed around learning units, vocabulary and grammar practice, mock exams, progress tracking, and FoxieAI as a study assistant.
+
+          <div class="visual-stage">
+            <div class="media-pane active" id="bio-live-ai">
+              <img
+                src="assets/biology-live-ai.png"
+                alt="Giao diện BioLearn 10 hoạt động thực tế cùng trợ lý BiopetAI"
+                class="zoomable-img"
+                loading="lazy"
+              />
+              <span class="zoom-hint" data-i18n="prod.zoomHint">🔍 Click ảnh để phóng to</span>
+            </div>
+
+            <div class="media-pane" id="bio-screen">
+              <img
+                src="assets/biology.png"
+                alt="Giao diện trang chủ BioLearn 10 — Học Sinh học lớp 10"
+                class="zoomable-img"
+                loading="lazy"
+              />
+              <span class="zoom-hint" data-i18n="prod.zoomHint">🔍 Click ảnh để phóng to</span>
+            </div>
+
+            <div class="media-pane ai-sim-pane" id="bio-agent">
+              <div class="sim-header">
+                <div>
+                  <span class="mono-badge">INTERACTIVE PROMPT &amp; AGENT DEMO</span>
+                  <h4>BiopetAI · Gemini 2.5 Flash Tutor</h4>
+                </div>
+                <span class="sim-model-pill">gemini-2.5-flash · temp 0.7</span>
+              </div>
+
+              <div class="sim-chat" id="biopet-chat-log">
+                <div class="chat-bubble bot" data-i18n="prod.bio.simWelcome">
+                  Xin chào! Mình là BiopetAI 🌱 Hỏi mình bất kỳ khái niệm Sinh học 10 nào theo cách tự nhiên nhất nhé!
+                </div>
+              </div>
+
+              <div class="sim-prompts">
+                <span class="sim-prompt-label" data-i18n="prod.bio.simTry">Thử câu hỏi mẫu của học sinh:</span>
+                <div class="sim-chip-row">
+                  <button type="button" class="sim-chip" data-question="atp" data-i18n="prod.bio.q1">Vì sao ATP là đồng tiền năng lượng?</button>
+                  <button type="button" class="sim-chip" data-question="mitosis" data-i18n="prod.bio.q2">Phân biệt nguyên phân &amp; giảm phân?</button>
+                  <button type="button" class="sim-chip" data-question="prompt" data-i18n="prod.bio.q3">Xem System Prompt thật trong repo</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="project-meta-row">
+            <span class="proj-index">PRODUCT 01 · SOLO END-TO-END</span>
+            <span class="proj-domain" data-i18n="prod.bio.domain">AI-Integrated EdTech Platform</span>
+          </div>
+
+          <h3 class="project-title">BioLearn 10 — Biology Learning Platform</h3>
+          <p class="project-tagline" data-i18n="prod.bio.summary">
+            Nền tảng học tập số Sinh học lớp 10 tích hợp trợ lý <strong>BiopetAI (Gemini 2.5 Flash)</strong> giải đáp kiến thức theo ngữ cảnh tự nhiên ngay trên màn hình học, đi kèm hệ thống khóa học, học liệu PDF, quiz tương tác và dashboard phân quyền.
           </p>
 
-          <div class="link-row">
-            <a class="btn small primary" href="https://vocafox-english.onrender.com/" target="_blank" rel="noopener noreferrer">Open live website</a>
-            <a class="btn small secondary" href="https://github.com/nguyenbao7890/VocaFox-English" target="_blank" rel="noopener noreferrer">View project repository</a>
-            <a class="btn small ghost" href="#case-vocafox">Read build process</a>
+          <div class="case-tabs" role="tablist" aria-label="Chi tiết Case Study BioLearn 10">
+            <button type="button" class="case-tab active" data-tab-target="bio-tab-product" data-i18n="tabs.product">Bài toán &amp; UX Flow</button>
+            <button type="button" class="case-tab" data-tab-target="bio-tab-ai" data-i18n="tabs.ai">Đòn bẩy AI &amp; Prompt</button>
+            <button type="button" class="case-tab" data-tab-target="bio-tab-tech" data-i18n="tabs.tech">Kiến trúc &amp; Làm chủ</button>
           </div>
 
-          <div class="tech-tags" aria-label="Technologies used">
-            <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Express</span><span>Supabase</span><span>Google GenAI</span><span>Recharts</span><span>Render</span>
+          <div class="case-panels">
+            <div class="case-panel active" id="bio-tab-product">
+              <ul class="clean-bullets">
+                <li data-i18n="prod.bio.t1.b1"><strong>Nỗi đau người học:</strong> Sinh học 10 giàu khái niệm trừu tượng (tế bào học, chuyển hóa, phân bào); tài liệu chữ thuần túy gây quá tải và thiếu phản hồi tức thì khi học sinh thắc mắc.</li>
+                <li data-i18n="prod.bio.t1.b2"><strong>Luồng trải nghiệm khép kín:</strong> <em>Khám phá khóa học → Học bài trực quan &amp; tải PDF → Làm Quiz kiểm tra → Mở BiopetAI hỏi đáp ngay tại góc màn hình</em>.</li>
+                <li data-i18n="prod.bio.t1.b3"><strong>Kiến trúc đa vai trò:</strong> Thiết kế page-mapping rõ ràng cho khách truy cập, Học sinh, Phụ huynh theo dõi chuyên cần/điểm số và Admin quản trị khóa học.</li>
+              </ul>
+            </div>
+
+            <div class="case-panel" id="bio-tab-ai">
+              <ul class="clean-bullets">
+                <li data-i18n="prod.bio.t2.b1"><strong>Thiết kế System Prompt cho BiopetAI:</strong> Cấu hình REST controller gọi <code>gemini-2.5-flash</code> kèm ngữ cảnh hội thoại — định hướng AI hiểu câu hỏi đời thường của học sinh, giải thích bằng ví dụ gần gũi và sửa sai nhẹ nhàng không máy móc.</li>
+                <li data-i18n="prod.bio.t2.b2"><strong>Vibe Coding tăng tốc thực thi:</strong> Phối hợp <strong>Claude Code, Cursor, Google Antigravity</strong> để dựng hệ thống UI component, cấu trúc hóa học liệu chương bài và debug luồng API/Database.</li>
+              </ul>
+            </div>
+
+            <div class="case-panel" id="bio-tab-tech">
+              <ul class="clean-bullets">
+                <li data-i18n="prod.bio.t3.b1"><strong>Full-stack thực tế:</strong> React 19 + Tailwind CSS + Framer Motion + Recharts (Frontend); Node.js/Express + PostgreSQL/Supabase + JWT Auth + Multer (Backend).</li>
+                <li data-i18n="prod.bio.t3.b2"><strong>Quyết định Product thủ công:</strong> Tự chủ phân cấp thông tin học liệu, kiểm soát trạng thái loading/error khi gọi LLM API, quản lý Git và triển khai lên Render.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tech-chip-row">
+            <span>React 19</span>
+            <span>Tailwind CSS</span>
+            <span>Node.js / Express</span>
+            <span>PostgreSQL / Supabase</span>
+            <span>Gemini 2.5 Flash API</span>
+            <span>Claude Code · Antigravity</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              class="btn btn-primary btn-sm"
+              href="https://biology-learning.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="prod.openLive"
+            >Mở Website Live ↗</a>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="https://github.com/nguyenbao7890/Biology-Learning"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="prod.openRepo"
+            >Xem GitHub Repo ↗</a>
           </div>
         </div>
       </article>
 
-      <article id="biology" class="project-card featured-project reverse">
-        <div class="project-media">
-          <img src="assets/biology.png" alt="Preview image for Biology Learning Website" />
-        </div>
-        <div class="project-body">
-          <div class="project-topline">
-            <span class="tag-number">Project 02</span>
-            <span class="tag-type">Grade 10 Biology learning website</span>
+      <!-- PRODUCT 02: NHAT KY QUA QUYT -->
+      <article class="product-showcase reverse-layout reveal" id="project-quaquyt">
+        <div class="showcase-visual">
+          <div class="browser-chrome">
+            <div class="chrome-left">
+              <div class="chrome-dots"><span></span><span></span><span></span></div>
+              <a
+                class="chrome-url"
+                href="https://nhat-ky-qua-quyt.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Mở trang live"
+              >
+                <span class="live-indicator"></span>nhat-ky-qua-quyt.netlify.app ↗
+              </a>
+            </div>
+            <div class="media-switcher" role="tablist" aria-label="Chế độ xem Nhật Ký Quả Quýt">
+              <button
+                type="button"
+                class="media-tab active"
+                data-media-target="quyt-home"
+                data-i18n="prod.quyt.viewHome"
+              >Trang chủ</button>
+              <button
+                type="button"
+                class="media-tab"
+                data-media-target="quyt-podcast"
+                data-i18n="prod.quyt.viewPodcast"
+              >Podcast Player</button>
+              <button
+                type="button"
+                class="media-tab"
+                data-media-target="quyt-story"
+                data-i18n="prod.quyt.viewStory"
+              >Chương Xuân</button>
+            </div>
           </div>
-          <h3>Biology Learning Website</h3>
-          <p class="project-summary">
-            A Grade 10 Biology learning website focused on presenting lessons in a structured, visual, and student-friendly way. It includes learning content, quizzes, dashboard-oriented navigation, role-based pages, and BiopetAI as a learning assistant in the interface.
+
+          <div class="visual-stage warm-stage">
+            <div class="media-pane active" id="quyt-home">
+              <img
+                src="assets/quaquyt-home.png"
+                alt="Trang chủ Nhật Ký Quả Quýt — Khi đời ném cho ta những quả quýt chua"
+                class="zoomable-img"
+                loading="lazy"
+              />
+              <span class="zoom-hint" data-i18n="prod.zoomHint">🔍 Click ảnh để phóng to</span>
+            </div>
+
+            <div class="media-pane" id="quyt-podcast">
+              <img
+                src="assets/quaquyt-podcast.png"
+                alt="Trình phát Podcast chữa lành và danh sách tập trong Nhật Ký Quả Quýt"
+                class="zoomable-img"
+                loading="lazy"
+              />
+              <span class="zoom-hint" data-i18n="prod.zoomHint">🔍 Click ảnh để phóng to</span>
+            </div>
+
+            <div class="media-pane" id="quyt-story">
+              <img
+                src="assets/quaquyt.png"
+                alt="Chương Xuân: Mầm Quýt Trong Sân Nhà — Hành trình nhận diện bản thân"
+                class="zoomable-img"
+                loading="lazy"
+              />
+              <span class="zoom-hint" data-i18n="prod.zoomHint">🔍 Click ảnh để phóng to</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="project-meta-row">
+            <span class="proj-index">PRODUCT 02 · STORYTELLING &amp; PRODUCT TASTE</span>
+            <span class="proj-domain" data-i18n="prod.quyt.domain">Interactive EQ, Podcast &amp; Digital Journal</span>
+          </div>
+
+          <h3 class="project-title">Nhật Ký Quả Quýt</h3>
+          <p class="project-tagline" data-i18n="prod.quyt.summary">
+            Nền tảng kể chuyện số, rèn luyện trí tuệ cảm xúc (EQ) và viết nhật ký phản chiếu theo lộ trình <strong>4 mùa Xuân – Hạ – Thu – Đông</strong>: kết hợp <strong>Podcast chữa lành có waveform</strong>, truyện ngắn tương tác, bài trắc nghiệm Bản đồ Cảm xúc và bảng chia sẻ ẩn danh cùng cộng đồng.
           </p>
 
-          <div class="link-row">
-            <a class="btn small primary" href="https://biology-learning.onrender.com/" target="_blank" rel="noopener noreferrer">Open live website</a>
-            <a class="btn small secondary" href="https://github.com/nguyenbao7890/Biology-Learning" target="_blank" rel="noopener noreferrer">View project repository</a>
-            <a class="btn small ghost" href="#case-biology">Read build process</a>
+          <div class="case-tabs" role="tablist" aria-label="Chi tiết Case Study Nhật Ký Quả Quýt">
+            <button type="button" class="case-tab active" data-tab-target="quyt-tab-product" data-i18n="tabs.product">Bài toán &amp; UX Flow</button>
+            <button type="button" class="case-tab" data-tab-target="quyt-tab-ai" data-i18n="tabs.ai">Đòn bẩy AI &amp; Content</button>
+            <button type="button" class="case-tab" data-tab-target="quyt-tab-tech" data-i18n="tabs.tech">Kiến trúc &amp; Làm chủ</button>
           </div>
 
-          <div class="tech-tags" aria-label="Technologies used">
-            <span>React</span><span>JavaScript</span><span>Node/Express</span><span>Tailwind CSS</span><span>Recharts</span><span>Supabase/PostgreSQL</span><span>Render</span>
+          <div class="case-panels">
+            <div class="case-panel active" id="quyt-tab-product">
+              <ul class="clean-bullets">
+                <li data-i18n="prod.quyt.t1.b1"><strong>Zero-Friction Onboarding:</strong> Mở thẳng vào hành trình trải nghiệm mà không chặn người dùng bằng form đăng ký nặng nề (sử dụng phiên ẩn danh Firebase kết hợp lưu trữ cá nhân), tối ưu tỷ lệ chạm nội dung ngay từ giây đầu.</li>
+                <li data-i18n="prod.quyt.t1.b2"><strong>Luồng cảm xúc đa phương tiện:</strong> Dẫn dắt nhịp nhàng từ <em>Nghe Podcast có hướng dẫn → Đọc truyện ngắn ẩn dụ → Làm bài Test EQ 20 câu (thang Likert) → Viết nhật ký &amp; chia sẻ ẩn danh</em>.</li>
+                <li data-i18n="prod.quyt.t1.b3"><strong>Thẩm mỹ biên tập (Product Taste):</strong> Phối hợp font <em>Playfair Display</em> &amp; <em>Be Vietnam Pro</em>, bảng màu kem ấm <code>#FFF9F0</code> – cam quýt <code>#F26622</code> và chuyển cảnh mượt trên mọi kích thước màn hình.</li>
+              </ul>
+            </div>
+
+            <div class="case-panel" id="quyt-tab-ai">
+              <ul class="clean-bullets">
+                <li data-i18n="prod.quyt.t2.b1"><strong>Thiết kế Nội dung &amp; Tương tác với AI:</strong> Ứng dụng AI để phân rã khung năng lực EQ thành 4 chương mùa, lên bộ câu hỏi trắc nghiệm phản chiếu và các gợi ý thực hành chữa lành ngắn gọn.</li>
+                <li data-i18n="prod.quyt.t2.b2"><strong>Vibe Coding + Giữ chất giọng con người:</strong> Dùng AI coding agents dựng nhanh các module phức tạp (AudioPlayer, EQTest có đồng hồ đếm ngược, JournalModal, StatusFeed), sau đó <strong>tự biên tập lại từng câu chữ</strong> để giữ trọn cảm xúc tự nhiên, không sáo rỗng.</li>
+              </ul>
+            </div>
+
+            <div class="case-panel" id="quyt-tab-tech">
+              <ul class="clean-bullets">
+                <li data-i18n="prod.quyt.t3.b1"><strong>Tech Stack hiện đại:</strong> React 19 + TypeScript + Vite 6 + Tailwind CSS v4 + Motion (Framer Motion) + Firebase Auth &amp; Cloud Firestore.</li>
+                <li data-i18n="prod.quyt.t3.b2"><strong>Quyết định kỹ thuật tự chủ:</strong> Tách dữ liệu mùa có cấu trúc trong <code>seasonsData.ts</code> để dễ mở rộng, thiết lập Firestore Rules cho StatusFeed ẩn danh và triển khai tự động trên Netlify.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tech-chip-row">
+            <span>React 19</span>
+            <span>TypeScript</span>
+            <span>Vite 6</span>
+            <span>Tailwind CSS v4</span>
+            <span>Motion</span>
+            <span>Firebase &amp; Firestore</span>
+            <span>Netlify</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              class="btn btn-primary btn-sm"
+              href="https://nhat-ky-qua-quyt.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="prod.openLive"
+            >Mở Website Live ↗</a>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="https://github.com/nguyenbao7890/nhat-ky-qua-quyt"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="prod.openRepo"
+            >Xem GitHub Repo ↗</a>
           </div>
         </div>
       </article>
 
-      <article id="quaquyt" class="project-card featured-project">
-        <div class="project-media">
-          <img src="assets/quaquyt.png" alt="Preview image for Nhat Ky Qua Quyt" />
-        </div>
-        <div class="project-body">
-          <div class="project-topline">
-            <span class="tag-number">Project 03</span>
-            <span class="tag-type">Digital journal and storytelling website</span>
+      <!-- COMMERCIAL AI CASE HIGHLIGHT: MASSKO -->
+      <article class="commercial-case reveal" id="massko-case">
+        <div class="comm-header">
+          <div>
+            <span class="eyebrow" data-i18n="comm.eyebrow">CASE THỰC CHIẾN DOANH NGHIỆP · MASSKO TECHNOLOGY (MASSCOM VIETNAM JSC)</span>
+            <h3 data-i18n="comm.title">Thiết kế AI Agent, Memory &amp; PO Support trên 3 Thiết bị Tiêu dùng Thông minh</h3>
           </div>
-          <h3>Nhat Ky Qua Quyt</h3>
-          <p class="project-summary">
-            A personal digital journal and storytelling website focused on emotional reading experience, content flow, lightweight interaction, audio, EQ test, status feed, and seasonal content. This project demonstrates UI/UX thinking, content planning, and turning an abstract idea into a structured web experience.
+          <span class="nda-badge" data-i18n="comm.badge">✓ 2 Thiết bị đã Ra mắt Thương mại</span>
+        </div>
+
+        <div class="comm-grid">
+          <div class="comm-item">
+            <span class="mono-num">01 · MULTI-TURN CONVERSATION UX</span>
+            <h4 data-i18n="comm.c1.title">Kịch bản hội thoại đa lượt tự nhiên</h4>
+            <p data-i18n="comm.c1.body">Thiết kế luồng hội thoại đa lượt và kịch bản tương tác bám sát tâm lý, thói quen sinh hoạt hàng ngày của người dùng trên các thiết bị phần cứng tích hợp AI Agent.</p>
+          </div>
+          <div class="comm-item">
+            <span class="mono-num">02 · PROMPT, PERSONA &amp; MEMORY</span>
+            <h4 data-i18n="comm.c2.title">Kiến trúc System Prompt &amp; Bộ nhớ người dùng</h4>
+            <p data-i18n="comm.c2.body">Xây dựng System Prompt, định hình Persona, cấu trúc lưu trữ User Memory và tinh chỉnh Intent / Action Triggers giúp AI phản hồi cá nhân hóa theo ngữ cảnh.</p>
+          </div>
+          <div class="comm-item">
+            <span class="mono-num">03 · EVAL DATASETS, QA &amp; PO SUPPORT</span>
+            <h4 data-i18n="comm.c3.title">Bộ dữ liệu kiểm thử, QA &amp; Tài liệu ra mắt</h4>
+            <p data-i18n="comm.c3.body">Phát triển bộ test dataset Intent/Lệnh điều khiển/Q&amp;A sát mẫu giọng nói thực tế; hỗ trợ PO viết tài liệu yêu cầu, review UX trên 3 thiết bị và biên soạn cẩm nang vận hành cho 2 thiết bị thương mại.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= EXPERIENCE & CREDENTIALS ================= -->
+    <section id="experience" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="exp.eyebrow">HÀNH TRÌNH THỰC CHIẾN &amp; NỀN TẢNG</span>
+        <h2 data-i18n="exp.title">Kinh nghiệm làm việc, Học vấn &amp; Giải thưởng</h2>
+      </div>
+
+      <div class="exp-layout">
+        <div class="timeline-col">
+          <div class="timeline-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">07/2026 – 12/2026</span>
+              <span class="tl-badge" data-i18n="exp.r1.tag">AI Agent &amp; PO Support</span>
+            </div>
+            <h3>AI Conversation Designer (with PO Support)</h3>
+            <p class="tl-company">Massko Technology Investment Co., Ltd. (A Member of Masscom Vietnam JSC)</p>
+            <ul class="clean-bullets">
+              <li data-i18n="exp.r1.b1">Thiết kế luồng hội thoại đa lượt, System Prompt, Persona và cấu trúc User Memory cho các thiết bị tiêu dùng tích hợp AI Agent.</li>
+              <li data-i18n="exp.r1.b2">Xây dựng bộ dữ liệu kiểm thử Intent, Action-command &amp; Q&amp;A bao phủ đa dạng mẫu câu giao tiếp thực tế nhằm nâng độ chính xác nhận diện và thực thi tác vụ.</li>
+              <li data-i18n="exp.r1.b3">Phối hợp cùng đội Dev &amp; Design ở vai trò PO Support để viết tài liệu yêu cầu sản phẩm, review UX đầu-cuối trên 3 thiết bị AI, trực tiếp test QA và biên soạn hướng dẫn sử dụng/vận hành cho 2 thiết bị đã ra mắt.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">03/2026 – 06/2026</span>
+              <span class="tl-badge" data-i18n="exp.r2.tag">Web &amp; Vibe Coding</span>
+            </div>
+            <h3>Front-end Developer Intern</h3>
+            <p class="tl-company">Bach Kim Educational Network Company</p>
+            <ul class="clean-bullets">
+              <li data-i18n="exp.r2.b1">Phát triển tính năng web và giao diện người dùng responsive bằng HTML5, CSS3, JavaScript, SQL cơ bản và tích hợp REST API bên thứ ba.</li>
+              <li data-i18n="exp.r2.b2">Áp dụng quy trình Vibe Coding với AI coding agents (Claude, Google Antigravity, Codex) kết hợp Git/GitHub để đẩy nhanh tốc độ dựng UI, chủ động review và debug code do AI sinh ra.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">05/2025 – 07/2025</span>
+              <span class="tl-badge" data-i18n="exp.r3.tag">Gamification &amp; UX</span>
+            </div>
+            <h3>Digital Learning Material Developer Intern</h3>
+            <p class="tl-company">Agile Academy Joint Stock Company</p>
+            <ul class="clean-bullets">
+              <li data-i18n="exp.r3.b1">Tái thiết kế và số hóa các chương trình đào tạo truyền thống sang định dạng trực tuyến có cấu trúc, xây dựng tính năng tương tác Gamification giúp tăng mức độ gắn kết và trải nghiệm người học.</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="credentials-col">
+          <div class="cred-card reveal">
+            <span class="mono-tag" data-i18n="cred.eduTag">HỌC VẤN</span>
+            <h3 data-i18n="cred.uni">Trường Đại học Giáo dục – ĐHQG Hà Nội</h3>
+            <p class="cred-sub" data-i18n="cred.major">Cử nhân Quản trị Công nghệ Giáo dục · 2022 – 2026</p>
+            <div class="gpa-pill">GPA: 3.3 / 4.0</div>
+          </div>
+
+          <div class="cred-card highlight-cred reveal">
+            <span class="mono-tag" data-i18n="cred.honorTag">GIẢI THƯỞNG &amp; NGOẠI NGỮ</span>
+            <ul class="cred-list">
+              <li>
+                <strong data-i18n="cred.h1.title">🏆 Giải Nhì Nghiên cứu Khoa học cấp Trường (2025)</strong>
+                <span data-i18n="cred.h1.desc">Đề tài: "Nâng cao năng lực số cho sinh viên thông qua hoạt động CLB Công nghệ Giáo dục" — ĐH Giáo dục, ĐHQGHN.</span>
+              </li>
+              <li>
+                <strong data-i18n="cred.h2.title">🇬🇧 Tiếng Anh Aptis ESOL – B2 CEFR (2026)</strong>
+                <span data-i18n="cred.h2.desc">Cấp bởi Hội đồng Anh (British Council) — đọc tài liệu kỹ thuật, viết PRD &amp; làm chủ hệ sinh thái AI quốc tế.</span>
+              </li>
+              <li>
+                <strong data-i18n="cred.h3.title">🇨🇳 Tiếng Trung HSK 4 &amp; HSKK Trung cấp (2025)</strong>
+                <span data-i18n="cred.h3.desc">Lợi thế lớn khi benchmark nhanh xu hướng AI apps, video/creative tools và thị trường đa quốc gia.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cred-card reveal">
+            <span class="mono-tag" data-i18n="cred.actTag">HOẠT ĐỘNG &amp; TRUYỀN THÔNG</span>
+            <ul class="cred-list compact">
+              <li>
+                <strong data-i18n="cred.a1.title">Ủy viên BCH Đoàn Khoa Công nghệ Giáo dục (2023 – 2026)</strong>
+                <span data-i18n="cred.a1.desc">Tổ chức sự kiện học thuật, truyền thông và thúc đẩy phong trào sinh viên toàn khoa.</span>
+              </li>
+              <li>
+                <strong data-i18n="cred.a2.title">Ban Truyền thông – CLB Công nghệ Giáo dục (2024 – 2026)</strong>
+                <span data-i18n="cred.a2.desc">Sản xuất nội dung số, khám phá ứng dụng AI trong học tập và truyền thông đa phương tiện.</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= WORKFLOW & SKILLS MATRIX ================= -->
+    <section id="workflow" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="wf.eyebrow">VÒNG LẶP THỰC THI CỦA MÌNH</span>
+        <h2 data-i18n="wf.title">Quy trình 5 bước từ Insight đến Sản phẩm Vận hành Thật</h2>
+        <p data-i18n="wf.desc">
+          AI giúp mình rút ngắn khoảng cách từ ý tưởng đến bản chạy thử xuống tính bằng giờ; tư duy Product và kiểm thử thủ công giữ cho sản phẩm đi đúng hướng.
+        </p>
+      </div>
+
+      <div class="workflow-steps">
+        <div class="wf-card reveal">
+          <span class="wf-step">01</span>
+          <h3 data-i18n="wf.s1.title">Insight &amp; Chọn bài toán</h3>
+          <p data-i18n="wf.s1.body">Tìm hiểu nhu cầu người dùng, phân tích đối thủ &amp; xu hướng để xác định giá trị cốt lõi cần kiểm chứng.</p>
+        </div>
+        <div class="wf-card reveal">
+          <span class="wf-step">02</span>
+          <h3 data-i18n="wf.s2.title">UX Flow, PRD &amp; Prompt Spec</h3>
+          <p data-i18n="wf.s2.body">Thiết kế luồng màn hình, viết User Stories và xây dựng System Prompt / Memory / Intent rõ ràng.</p>
+        </div>
+        <div class="wf-card reveal">
+          <span class="wf-step">03</span>
+          <h3 data-i18n="wf.s3.title">Vibe-Code &amp; Dựng Automation</h3>
+          <p data-i18n="wf.s3.body">Dùng Claude Code, Cursor, Antigravity, n8n dựng nhanh MVP, kết nối Auth, Database và LLM API.</p>
+        </div>
+        <div class="wf-card reveal">
+          <span class="wf-step">04</span>
+          <h3 data-i18n="wf.s4.title">Review Code &amp; Agent QA</h3>
+          <p data-i18n="wf.s4.body">Kiểm tra chất lượng code AI tạo ra, rà soát UX đa thiết bị và chạy bộ test dataset bắt lỗi biên.</p>
+        </div>
+        <div class="wf-card reveal">
+          <span class="wf-step">05</span>
+          <h3 data-i18n="wf.s5.title">Ship, Đo lường &amp; Lặp vòng</h3>
+          <p data-i18n="wf.s5.body">Triển khai thực tế, lắng nghe dữ liệu hành vi &amp; phản hồi người dùng để tối ưu liên tục.</p>
+        </div>
+      </div>
+
+      <div class="skills-matrix reveal">
+        <div class="matrix-group">
+          <h4 data-i18n="sk.g1">Vibe Coding &amp; AI Automation</h4>
+          <div class="matrix-tags">
+            <span>Claude Code</span>
+            <span>Google Antigravity</span>
+            <span>Cursor</span>
+            <span>OpenAI Codex</span>
+            <span>n8n Workflows</span>
+            <span>Mausbot (Agent Automation)</span>
+            <span>LLM API Integration</span>
+            <span>Rapid MVP / POC Prototyping</span>
+          </div>
+        </div>
+
+        <div class="matrix-group">
+          <h4 data-i18n="sk.g2">Product, Agent UX &amp; Content</h4>
+          <div class="matrix-tags">
+            <span>User &amp; Competitor Benchmarking</span>
+            <span>PRD / User Stories / Backlog</span>
+            <span>Multi-turn Dialogue &amp; Memory</span>
+            <span>Agent Intent &amp; Eval Datasets</span>
+            <span>Information Architecture</span>
+            <span>Gamification &amp; Storytelling</span>
+            <span>A/B Testing &amp; QA Review</span>
+          </div>
+        </div>
+
+        <div class="matrix-group">
+          <h4 data-i18n="sk.g3">Technical &amp; Design Stack</h4>
+          <div class="matrix-tags">
+            <span>HTML5 / CSS3 / JavaScript</span>
+            <span>React 19 / TypeScript</span>
+            <span>Python</span>
+            <span>Basic SQL · PostgreSQL</span>
+            <span>Supabase · Firebase</span>
+            <span>REST APIs</span>
+            <span>Git (GitHub, GitLab)</span>
+            <span>Figma · Canva · Notion</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section container">
+      <div class="contact-box reveal">
+        <div class="contact-copy">
+          <span class="eyebrow" data-i18n="ct.eyebrow">SẴN SÀNG ĐỒNG HÀNH FULL-TIME TẠI HÀ NỘI</span>
+          <h2 data-i18n="ct.title">Cùng biến ý tưởng tiếp theo thành sản phẩm AI có người dùng thật.</h2>
+          <p data-i18n="ct.desc">
+            Mình rất hào hứng được trao đổi sâu hơn về quy trình Vibe Coding, kinh nghiệm thiết kế AI Agent &amp; PO Support tại Massko, hoặc bắt tay ngay vào bài test thực chiến cùng đội ngũ.
           </p>
 
-          <div class="link-row">
-            <a class="btn small primary" href="https://nhat-ky-qua-quyt.netlify.app/" target="_blank" rel="noopener noreferrer">Open live website</a>
-            <a class="btn small secondary" href="https://github.com/nguyenbao7890/nhat-ky-qua-quyt" target="_blank" rel="noopener noreferrer">View project repository</a>
-            <a class="btn small ghost" href="#case-quaquyt">Read build process</a>
-          </div>
-
-          <div class="tech-tags" aria-label="Technologies used">
-            <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Firebase</span><span>Motion</span><span>React Hook Form</span><span>Netlify</span>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="section-shell detail-section">
-      <div class="section-heading">
-        <p class="eyebrow">Project case studies</p>
-        <h2>Detailed website-building process and AI usage</h2>
-        <p>This section is written for portfolio/code review. It explains the product goal, planning decisions, development process, AI-assisted workflow, and the manual work I handled myself.</p>
-      </div>
-
-      <article id="case-vocafox" class="case-study">
-        <div class="case-header">
-          <span class="case-index">01</span>
-          <div>
-            <h3>VocaFox English — English learning platform for Grade 9 students</h3>
-            <p>Live website: vocafox-english.onrender.com · Repository: VocaFox-English</p>
+          <div class="contact-cta-row">
+            <a class="btn btn-primary" href="mailto:nbao8887@gmail.com" data-i18n="ct.emailBtn">Gửi Email ngay</a>
+            <a
+              class="btn btn-secondary"
+              href="assets/Nguyen-Ngoc-Bao-AI-Builder-CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="ct.cvBtn"
+            >Mở CV (PDF) ↗</a>
+            <button
+              class="btn btn-ghost"
+              type="button"
+              data-copy="nbao8887@gmail.com"
+              data-i18n="ct.copyEmail"
+            >Sao chép Email</button>
+            <button
+              class="btn btn-ghost"
+              type="button"
+              data-copy="0975457725"
+              data-i18n="ct.copyPhone"
+            >Sao chép SĐT: 0975 457 725</button>
           </div>
         </div>
 
-        <div class="case-grid">
-          <div class="case-block">
-            <h4>Product goal</h4>
-            <p>
-              Grade 9 students need a structured place to study English and prepare for the Grade 10 entrance exam. I designed VocaFox as a learning flow rather than a simple content website: students can enter the platform, choose units, practice vocabulary and grammar, take mock exams, review progress, and ask FoxieAI when they need explanations.
-            </p>
+        <div class="contact-details-card">
+          <div class="detail-row">
+            <span>Email</span>
+            <a href="mailto:nbao8887@gmail.com">nbao8887@gmail.com</a>
           </div>
-          <div class="case-block">
-            <h4>Key features</h4>
-            <ul>
-              <li>Landing page explaining the learning product and its value.</li>
-              <li>Authentication with Supabase Auth and user roles for student, teacher, and admin experiences.</li>
-              <li>Main tabs such as dashboard, units, exams, practice, progress, teacher, and admin.</li>
-              <li>Learning content organized by Grade 9 English units, vocabulary, grammar, practice tasks, and mock exams.</li>
-              <li>Progress tracking for learning history, completed units, study time, and performance.</li>
-              <li>FoxieAI for study chat and question explanations after practice or exams.</li>
-            </ul>
+          <div class="detail-row">
+            <span data-i18n="ct.phoneLabel">Điện thoại</span>
+            <a href="tel:0975457725">0975 457 725</a>
           </div>
-          <div class="case-block">
-            <h4>Build process</h4>
-            <ol>
-              <li><strong>Requirement analysis:</strong> defined the target users as Grade 9 students preparing for entrance exams and listed the learning problems they face: scattered materials, lack of practice structure, and limited feedback after exercises.</li>
-              <li><strong>Product planning:</strong> divided the product into learning units, practice, exams, progress, teacher/admin management, and AI support instead of building one long static page.</li>
-              <li><strong>UI/UX structure:</strong> planned a dashboard-based interface so students can move quickly between learning, practicing, checking results, and asking questions.</li>
-              <li><strong>Frontend development:</strong> built the interface with React, TypeScript, and Vite, then separated repeated UI parts into components.</li>
-              <li><strong>Backend and data:</strong> used Express and Supabase for authentication, data flow, and server-side API handling.</li>
-              <li><strong>AI integration:</strong> connected the learning assistant flow with Google GenAI/Gemini-related API handling for chat and explanation features.</li>
-              <li><strong>Testing and deployment:</strong> checked user flows, button links, responsive layout, API behavior, and deployed the website on Render.</li>
-            </ol>
+          <div class="detail-row">
+            <span>GitHub</span>
+            <a href="https://github.com/nguyenbao7890" target="_blank" rel="noopener noreferrer">github.com/nguyenbao7890 ↗</a>
           </div>
-          <div class="case-block">
-            <h4>Code structure I can explain in review</h4>
-            <ul>
-              <li><code>src/App.tsx</code>: coordinates user state, tabs, exams, AI chat, and learning progress.</li>
-              <li><code>src/components</code>: contains UI areas such as Header, Dashboard, Units, Exams, Practice, Progress, Teacher, Admin, and AIChatBox.</li>
-              <li><code>src/data</code>: stores learning and exam-related data used by the interface.</li>
-              <li><code>server.ts</code>: handles Express server logic, Supabase connection, and Google GenAI/Gemini-related requests.</li>
-            </ul>
-          </div>
-          <div class="case-block highlight-block">
-            <h4>How I used AI tools</h4>
-            <ol>
-              <li><strong>Learning requirement breakdown:</strong> used AI to break Grade 9 English learning into vocabulary, grammar, unit learning, mock exams, error review, and progress tracking.</li>
-              <li><strong>Content planning:</strong> used AI to draft page sections, learning-unit structure, feature descriptions, sample practice formats, and explanation patterns.</li>
-              <li><strong>Prompt design for FoxieAI:</strong> designed the assistant direction so it behaves like a supportive English tutor, gives concise explanations, and stays aligned with exam preparation.</li>
-              <li><strong>Coding support:</strong> used ChatGPT/Claude/Cursor to support component structure, TypeScript debugging, state flow, API request handling, localStorage logic, and responsive UI issues.</li>
-              <li><strong>Output review:</strong> checked AI outputs manually, rewrote unnatural wording, adjusted learning explanations, and added fallbacks where AI/API behavior could fail.</li>
-            </ol>
-          </div>
-          <div class="case-block manual-block">
-            <h4>Manual work and decisions</h4>
-            <ul>
-              <li>Defined the product direction for Grade 9 students preparing for the Grade 10 entrance exam.</li>
-              <li>Designed the learning flow: learn unit → practice → take exam → review mistakes → ask AI.</li>
-              <li>Organized layout hierarchy, cards, CTA placement, color rhythm, and responsive behavior.</li>
-              <li>Reviewed content quality, English/Vietnamese wording, and learning logic.</li>
-              <li>Managed Git/GitHub repository, deployed to Render, and tested the live URL after deployment.</li>
-            </ul>
+          <div class="detail-row">
+            <span data-i18n="ct.locLabel">Khu vực</span>
+            <strong data-i18n="ct.locVal">Hoàng Mai, Hà Nội (Full-time On-site)</strong>
           </div>
         </div>
-      </article>
-
-      <article id="case-biology" class="case-study">
-        <div class="case-header">
-          <span class="case-index">02</span>
-          <div>
-            <h3>Biology Learning Website — Grade 10 Biology learning website</h3>
-            <p>Live website: biology-learning.onrender.com · Repository: Biology-Learning</p>
-          </div>
-        </div>
-
-        <div class="case-grid">
-          <div class="case-block">
-            <h4>Product goal</h4>
-            <p>
-              Grade 10 Biology includes many abstract concepts. If the content is presented as long text only, students may find it difficult to follow. I built this website as a digital learning prototype that turns Biology content into structured chapters, lessons, quizzes, dashboards, and a learning assistant interface.
-            </p>
-          </div>
-          <div class="case-block">
-            <h4>Key features</h4>
-            <ul>
-              <li>Landing page for introducing the Biology learning product.</li>
-              <li>Login flow and dashboard access.</li>
-              <li>Role-based navigation using page mapping for different user types.</li>
-              <li>Learning modules, chapter data, lesson structure, quizzes, marketplace-like resources, and student-related data.</li>
-              <li>Consistent dashboard layout for learning and management areas.</li>
-              <li>BiopetAIChat as a learning assistant inside the interface.</li>
-            </ul>
-          </div>
-          <div class="case-block">
-            <h4>Build process</h4>
-            <ol>
-              <li><strong>Requirement analysis:</strong> identified the main learning challenge: Biology content needs to be structured visually and broken into smaller, easier-to-follow parts.</li>
-              <li><strong>Information architecture:</strong> grouped the product into landing page, login/dashboard, lessons, quizzes, role-based pages, and chatbot support.</li>
-              <li><strong>Learning design:</strong> transformed subject content into a web learning flow: choose chapter → read lesson → check understanding → use support tools.</li>
-              <li><strong>UI/UX design:</strong> created a dashboard-oriented layout to reduce confusion and make learning resources easier to access.</li>
-              <li><strong>Development:</strong> built the frontend with React/JavaScript, structured page components, and prepared backend/server logic.</li>
-              <li><strong>Testing:</strong> checked page switching, role-based navigation, UI readability, lesson/quiz display, and dashboard consistency.</li>
-              <li><strong>Deployment:</strong> deployed the website on Render and tested the live link after deployment.</li>
-            </ol>
-          </div>
-          <div class="case-block">
-            <h4>Code structure I can explain in review</h4>
-            <ul>
-              <li><code>src/App.jsx</code>: manages landing/login/dashboard states, user role, current page, and displayed component.</li>
-              <li><code>src/components/chatbot</code>: contains the BiopetAI chatbot area.</li>
-              <li><code>src/data</code>: contains data files such as chapters, quizzes, marketplace items, students, and landing page data.</li>
-              <li><code>src/pages</code>: organizes pages for public, student, parent, admin, and shared experiences.</li>
-              <li><code>backend/server.js</code>: handles backend startup and database connection checks.</li>
-            </ul>
-          </div>
-          <div class="case-block highlight-block">
-            <h4>How I used AI tools</h4>
-            <ol>
-              <li><strong>Learning content analysis:</strong> used AI to break Biology topics into chapters, lessons, learning goals, and quiz-style checks.</li>
-              <li><strong>Content transformation:</strong> used AI to rewrite long learning material into shorter web-friendly explanations.</li>
-              <li><strong>Interface ideation:</strong> used AI to generate layout ideas for dashboards, lesson cards, landing sections, quizzes, and student support areas.</li>
-              <li><strong>Coding support:</strong> used AI tools to suggest component separation, page mapping, reusable layout patterns, and React/JavaScript debugging approaches.</li>
-              <li><strong>UX review:</strong> used AI as a reviewer to identify unclear hierarchy, long text, weak microcopy, and confusing learning flow.</li>
-            </ol>
-          </div>
-          <div class="case-block manual-block">
-            <h4>Manual work and decisions</h4>
-            <ul>
-              <li>Defined the e-learning product structure: landing page, dashboard, lessons, quizzes, and chatbot.</li>
-              <li>Selected how Biology content should be presented to Grade 10 students without overwhelming them.</li>
-              <li>Organized learning data, checked navigation logic, and reviewed user states.</li>
-              <li>Adjusted UI spacing, colors, responsive layout, and reading experience manually.</li>
-              <li>Managed Git/GitHub repository, deployed to Render, and verified the deployed website.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article id="case-quaquyt" class="case-study">
-        <div class="case-header">
-          <span class="case-index">03</span>
-          <div>
-            <h3>Nhat Ky Qua Quyt — digital journal, storytelling, and emotional experience website</h3>
-            <p>Live website: nhatkyquaquyt.netlify.app · Repository: nhat-ky-qua-quyt</p>
-          </div>
-        </div>
-
-        <div class="case-grid">
-          <div class="case-block">
-            <h4>Product goal</h4>
-            <p>
-              This project explores digital storytelling and emotional reading experience. The goal was not to create a complex management system, but to turn an abstract personal concept into a structured website with story sections, journal-style content, audio, interaction, EQ test, status feed, and seasonal content.
-            </p>
-          </div>
-          <div class="case-block">
-            <h4>Key features</h4>
-            <ul>
-              <li>Homepage introducing the concept and emotional tone of the project.</li>
-              <li>Story sections, journal areas, library, status feed, and seasonal content.</li>
-              <li>AudioPlayer to support a richer reading experience.</li>
-              <li>EQTest and JournalModal to create lightweight personal interaction.</li>
-              <li>Components such as StorySection, JournalSection, GuidedSection, RightSidebar, SummerInteractive, and AutumnInteractive.</li>
-              <li>Static/React-style deployment on Netlify.</li>
-            </ul>
-          </div>
-          <div class="case-block">
-            <h4>Build process</h4>
-            <ol>
-              <li><strong>Concept development:</strong> defined the website as a digital journal and storytelling experience instead of a standard blog.</li>
-              <li><strong>Content planning:</strong> divided the experience into sections: introduction, story, journal, interactive moments, audio, seasonal content, and reflection.</li>
-              <li><strong>UI/UX direction:</strong> planned spacing, reading rhythm, section order, visual tone, and transitions so users can follow the experience naturally.</li>
-              <li><strong>Component development:</strong> separated the interface into reusable components such as audio player, story section, EQ test, status feed, and modal.</li>
-              <li><strong>Content organization:</strong> stored seasonal content in structured data so the website can be maintained and extended more easily.</li>
-              <li><strong>Testing and deployment:</strong> tested reading flow, interaction, responsive behavior, and deployed the website on Netlify.</li>
-            </ol>
-          </div>
-          <div class="case-block">
-            <h4>Code structure I can explain in review</h4>
-            <ul>
-              <li><code>src/components</code>: includes AboutUs, AudioPlayer, EQTest, JournalModal, JournalSection, Library, StatusFeed, StorySection, SummerInteractive, and AutumnInteractive.</li>
-              <li><code>src/seasonsData.ts</code>: stores structured seasonal content for the storytelling experience.</li>
-              <li><code>src/App.tsx</code>: coordinates the main interface sections.</li>
-              <li><code>firebase</code> and <code>firestore.rules</code>: prepare the project for data/user interaction expansion.</li>
-            </ul>
-          </div>
-          <div class="case-block highlight-block">
-            <h4>How I used AI tools</h4>
-            <ol>
-              <li><strong>Concept brainstorming:</strong> used AI to explore storytelling directions, content sections, emotional tone, and possible user interactions.</li>
-              <li><strong>Content structure:</strong> used AI to turn scattered ideas into a clearer reading flow with beginning, exploration, interaction, and reflection.</li>
-              <li><strong>UX writing:</strong> used AI to suggest titles, short descriptions, microcopy, and transition text, then rewrote them manually to keep a natural tone.</li>
-              <li><strong>Component planning:</strong> used AI to think through how to split the UI into smaller components such as audio, modal, story, and status feed.</li>
-              <li><strong>Experience review:</strong> used AI to review clarity, section order, CTA visibility, and whether the website felt like a connected experience instead of a long article.</li>
-            </ol>
-          </div>
-          <div class="case-block manual-block">
-            <h4>Manual work and decisions</h4>
-            <ul>
-              <li>Decided the creative concept, emotional direction, and visual style.</li>
-              <li>Organized section order, reading rhythm, white space, colors, and imagery.</li>
-              <li>Reviewed and rewrote content so it did not feel machine-generated.</li>
-              <li>Adjusted animation, layout, responsive behavior, and mobile experience.</li>
-              <li>Managed Git/GitHub repository, deployed to Netlify, and tested the final live website.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section id="ai-workflow" class="section-shell workflow-section">
-      <div class="section-heading">
-        <p class="eyebrow">My AI-assisted website workflow</p>
-        <h2>How I build websites with AI support</h2>
-        <p>AI does not replace the full process. I use AI as a productivity tool, while product direction, final decisions, quality control, UI/UX, testing, and deployment remain my responsibility.</p>
-      </div>
-      <div class="workflow-grid">
-        <div class="workflow-step"><span>01</span><h3>Understand requirements</h3><p>I identify the website goal, target users, required content, user flow, constraints, and success criteria.</p></div>
-        <div class="workflow-step"><span>02</span><h3>Plan the product</h3><p>I use AI to support sitemap, user flow, content outline, and task breakdown, then choose the final structure myself.</p></div>
-        <div class="workflow-step"><span>03</span><h3>Design UI/UX structure</h3><p>I define layout hierarchy, sections, CTAs, responsive behavior, and reading/learning flow. AI is used to generate alternatives and review unclear points.</p></div>
-        <div class="workflow-step"><span>04</span><h3>Develop the website</h3><p>I use Cursor, Claude, and ChatGPT to support components, debugging, refactoring, API prompts, backend logic, and technical explanations.</p></div>
-        <div class="workflow-step"><span>05</span><h3>Test and review</h3><p>I test links, buttons, forms, login states, responsive layout, console errors, readability, and content consistency.</p></div>
-        <div class="workflow-step"><span>06</span><h3>Deploy and improve</h3><p>I deploy to Render or Netlify, test the live URL, record issues after deployment, and improve the website based on actual behavior.</p></div>
-      </div>
-    </section>
-
-    <section id="skills" class="section-shell skills-section">
-      <div class="section-heading">
-        <p class="eyebrow">Relevant skills</p>
-        <h2>AI workflow, UI/UX, planning, web development, and Git/GitHub</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-card"><h3>AI workflow</h3><p>ChatGPT, Claude, Cursor, prompt planning, coding support, content review, debugging, and experience optimization.</p></div>
-        <div class="skill-card"><h3>UI/UX design</h3><p>Information hierarchy, section layout, CTA placement, responsive design, reading experience, and learning experience design.</p></div>
-        <div class="skill-card"><h3>Planning</h3><p>Requirement analysis, user flow, sitemap, content outline, task breakdown, and turning ideas into working web products.</p></div>
-        <div class="skill-card"><h3>Web development</h3><p>HTML/CSS, React, basic JavaScript/TypeScript, Node/Express, Supabase/Firebase, Netlify, and Render deployment.</p></div>
-        <div class="skill-card"><h3>Git / GitHub</h3><p>Repository management, code structure review, README writing, change tracking, and project-specific source code sharing.</p></div>
-        <div class="skill-card"><h3>Digital learning</h3><p>Digital learning material design, learning content structure, practice activities, learner experience, and educational product thinking.</p></div>
-      </div>
-    </section>
-
-    <section id="contact" class="section-shell contact-section">
-      <div class="contact-panel">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Ready to discuss my projects, code, and AI-assisted website-building process.</h2>
-          <p>I can explain how each website was planned, designed, built, tested, deployed, and improved, including how I used AI tools and how I made manual product and UI/UX decisions.</p>
-        </div>
-        <div class="contact-actions">
-          <a class="btn primary" href="mailto:nbao8887@gmail.com">Send email</a>
-          <a class="btn secondary" href="tel:0975457725">Call me</a>
-          <button class="btn ghost" type="button" data-copy-phone="0975457725">Copy phone number</button>
-        </div>
-        <ul class="contact-list">
-          <li><strong>Email:</strong> <a href="mailto:nbao8887@gmail.com">nbao8887@gmail.com</a></li>
-          <li><strong>Phone:</strong> <a href="tel:0975457725">0975457725</a></li>
-          <li><strong>Location:</strong> Hoang Mai, Hanoi</li>
-        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>© 2026 Nguyen Ngoc Bao. AI-assisted Frontend / Web Builder Portfolio.</p>
-    <a href="#top">Back to top ↑</a>
+  <footer class="site-footer container">
+    <p data-i18n="footer.copy">© 2026 Nguyễn Ngọc Bảo · AI Product Builder Portfolio.</p>
+    <a href="#top" data-i18n="footer.top">Lên đầu trang ↑</a>
   </footer>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div class="lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Đóng ảnh phóng to">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <div class="toast" id="copy-toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>

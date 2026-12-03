@@ -2,7 +2,7 @@
 
 Website cá nhân dạng nhật ký, kể chuyện và trải nghiệm cảm xúc.
 
-- Website: https://nhatkyquaquyt.netlify.app/
+- Website: https://nhat-ky-qua-quyt.netlify.app/
 - GitHub: https://github.com/nguyenbao7890/nhat-ky-qua-quyt
 
 ## Mục tiêu dự án
