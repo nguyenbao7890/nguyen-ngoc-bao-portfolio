@@ -1,420 +1,348 @@
 const translations = {
   vi: {
-    metaTitle: "Nguyễn Ngọc Bảo | AI Product Builder Portfolio",
+    metaTitle: "Nguyễn Ngọc Bảo | Portfolio Sản phẩm Cá nhân — AI Product Builder",
     metaDesc:
-      "Portfolio của Nguyễn Ngọc Bảo — AI Product Builder: Rapid Prototyping (Vibe Coding), Thiết kế AI Agent & Workflow, PO Support và Phát triển sản phẩm số thực tế.",
+      "Portfolio sản phẩm cá nhân của Nguyễn Ngọc Bảo (22/11/2004) — AI Product Builder: Tập hợp các sản phẩm số thực tế, tư duy trải nghiệm và phong cách ứng dụng AI.",
     copiedToast: "Đã sao chép vào bộ nhớ tạm!",
+    simWelcome:
+      "Xin chào! Mình là BiopetAI 🌱 Bạn muốn hỏi khái niệm Sinh học 10 nào theo cách tự nhiên nhất cũng được nhé!",
     strings: {
-      "nav.role": "AI Product Builder",
-      "nav.capabilities": "Năng lực lõi",
-      "nav.products": "Sản phẩm Live",
-      "nav.experience": "Kinh nghiệm",
-      "nav.workflow": "Quy trình Build",
-      "nav.contact": "Liên hệ",
-      "nav.hire": "Trao đổi ngay",
+      "person.name": "Nguyễn Ngọc Bảo",
+      "person.role": "AI Product Builder",
+      "person.dobChip": "🎂 22/11/2004",
+      "person.locChip": "📍 Hà Nội, Việt Nam",
+      "person.dobFull": "22/11/2004",
+      "person.locFull": "Hoàng Mai, Hà Nội, Việt Nam",
 
-      "hero.badge": "Sẵn sàng Full-time tại Hà Nội · AI Builder / AI Product Builder",
+      "nav.topAria": "Về đầu trang",
+      "nav.mainAria": "Điều hướng chính",
+      "nav.langAria": "Chuyển đổi ngôn ngữ Việt / Anh",
+      "nav.themeAria": "Đổi giao diện Sáng / Tối",
+      "nav.menuAria": "Mở menu điều hướng",
+      "nav.works": "Sản phẩm tiêu biểu",
+      "nav.style": "Phong cách cá nhân",
+      "nav.process": "Cách mình tạo sản phẩm",
+      "nav.contact": "Kết nối",
+      "nav.cta": "Xem sản phẩm ↓",
+
+      "hero.kicker": "PORTFOLIO SẢN PHẨM CÁ NHÂN · AI PRODUCT BUILDER",
       "hero.title":
-        'Biến insight người dùng thành <span class="text-gradient">sản phẩm AI chạy thật</span> — từ System Prompt, UX Flow đến MVP hoàn chỉnh.',
+        'Mình tạo ra những <span class="text-gradient">sản phẩm số giàu cảm xúc và chạy thật</span> — với AI là đòn bẩy sáng tạo.',
       "hero.lead":
-        "Mình là <strong>Product-minded AI Builder</strong> với 1 năm kinh nghiệm thực chiến giao thoa giữa <strong>Thiết kế Hội thoại &amp; PO Support cho AI Agent</strong> (3 thiết bị tiêu dùng thông minh tại Massko), <strong>Vibe Coding &amp; Web Development</strong> và <strong>Sản xuất Nội dung / Trải nghiệm Tương tác</strong>. Mình dùng AI làm đòn bẩy tốc độ cao nhưng luôn làm chủ logic sản phẩm, chất lượng code và cảm xúc người dùng cuối.",
-      "hero.ctaPrimary": "Khám phá Sản phẩm Đã Ship ↓",
-      "hero.ctaExp": "Case AI Agent @ Massko",
-      "hero.ctaCv": "Xem CV (PDF) ↗",
-      "hero.stackLabel": "AI BUILDER TOOLKIT",
+        "Chào bạn, mình là <strong>Bảo</strong>. Thay vì dừng lại ở những bản mô tả ý tưởng trên giấy, mình thích tự tay đi trọn hành trình hình thành một sản phẩm: từ thấu hiểu vấn đề của người dùng, thiết kế luồng trải nghiệm trực quan, định hình cá tính cho AI đến <strong>Vibe Coding</strong>, kiểm thử tỉ mỉ từng trạng thái và đưa sản phẩm ra hoạt động thực tế.",
+      "hero.btnPrimary": "Khám phá Sản phẩm Thực tế ↓",
+      "hero.btnSecondary": "Phong cách làm sản phẩm",
+      "hero.btnGhost": "Trò chuyện cùng mình",
+      "hero.toolkitLabel": "CÔNG CỤ MÌNH DÙNG ĐỂ BIẾN Ý TƯỞNG THÀNH SẢN PHẨM",
 
-      "profile.subtitle": "AI Product Builder · Rapid Prototyping & Agent UX",
-      "profile.loc": "Hoàng Mai, Hà Nội",
-      "metric.m1": "PO Support & thiết kế Agent UX (2 thiết bị đã ra mắt thương mại)",
-      "metric.m2": "Tự chủ end-to-end từ phân tích bài toán → Vibe Coding → Deploy",
-      "metric.m3": "Thực chiến AI Conversation Design, Frontend & Nội dung số",
-      "metric.m4": "ĐH Giáo dục – ĐHQGHN · Quản trị CN Giáo dục (GPA 3.3/4)",
+      "profile.cardAria": "Chân dung người làm sản phẩm",
+      "profile.imgAlt": "Chân dung minh họa của Nguyễn Ngọc Bảo",
+      "profile.tag": "CHÂN DUNG BUILDER",
+      "profile.tagline": "Người kể chuyện bằng Sản phẩm, UX & AI",
+      "profile.quote":
+        "“Công nghệ và AI giúp mình đi thật nhanh, nhưng sự thấu cảm người dùng và độ chỉn chu ở từng chi tiết mới là thứ giữ họ ở lại với sản phẩm.”",
+      "profile.d1.title": "Lấy trải nghiệm làm gốc",
+      "profile.d1.desc":
+        "Biến nội dung phức tạp thành hành trình thị giác nhẹ nhàng, dễ chạm.",
+      "profile.d2.title": "Làm chủ Vibe Coding",
+      "profile.d2.desc":
+        "Dựng nhanh MVP chạy thật, tự đọc hiểu, tinh chỉnh và kiểm soát chất lượng.",
 
-      "cap.eyebrow": "GIÁ TRỊ CỐT LÕI MANG ĐẾN ĐỘI NGŨ",
-      "cap.title": "Ba trụ cột của một AI Generalist mang tư duy Sản phẩm",
-      "cap.desc":
-        "Không chỉ dừng ở viết PRD trên giấy hay gõ prompt rời rạc — mình kết nối bài toán người dùng thật, tốc độ dựng MVP chạy được ngay và khả năng chuẩn hóa hệ thống AI.",
-      "cap.p1.title": "Rapid Prototyping & Vibe Coding có kiểm soát",
-      "cap.p1.body":
-        "Biến nhanh ý tưởng thành web app, tính năng và landing page chạy thật bằng <strong>Claude Code, Cursor, Google Antigravity, Codex</strong>. Hiểu cấu trúc React/Node/SQL để chủ động review, debug lỗi do AI sinh ra và đảm bảo sản phẩm vận hành ổn định.",
-      "cap.p1.b1": "Dựng full-stack MVP (UI/UX, Auth, REST API, Database, LLM)",
-      "cap.p1.b2": "Đánh giá, kiểm soát code AI & thiết kế fallback khi lỗi API",
-      "cap.p1.b3": "Quản lý Git/GitHub, GitLab & deploy thực tế (Vercel, Render, Netlify)",
+      "works.eyebrow": "TÁC PHẨM & SẢN PHẨM ĐÃ TRIỂN KHAI",
+      "works.title": "Hai sản phẩm tiêu biểu thể hiện hai sắc thái làm sản phẩm của mình",
+      "works.desc":
+        "Một bên là <strong>nền tảng học tập tích hợp trợ lý AI thời gian thực</strong> giải quyết bài toán tri thức trừu tượng; một bên là <strong>không gian tương tác đa phương tiện (Podcast, Truyện ngắn, Trắc nghiệm EQ, Nhật ký)</strong> nuôi dưỡng đời sống cảm xúc. Cả hai đều đang chạy thực tế và mở toàn bộ mã nguồn.",
 
-      "cap.p2.title": "Thiết kế AI Agent, System Prompt & Tự động hóa",
-      "cap.p2.body":
-        "Kinh nghiệm thực chiến thiết kế <strong>luồng hội thoại đa lượt, Persona, cấu trúc bộ nhớ người dùng (User Memory)</strong> và trigger hành động cho thiết bị AI tiêu dùng. Dựng workflow tự động hóa bằng <strong>n8n, Mausbot</strong> và LLM API.",
-      "cap.p2.b1": "Kiến trúc System Prompt, Intent recognition & Action triggers",
-      "cap.p2.b2": "Xây dựng bộ dataset kiểm thử Q&A sát ngôn ngữ tự nhiên đời thực",
-      "cap.p2.b3": "Hands-on QA kiểm định chất lượng phản hồi AI trước khi ra mắt",
+      "common.openLive": "Trải nghiệm Bản Live ↗",
+      "common.openRepo": "Mã nguồn GitHub ↗",
+      "common.zoomHint": "🔍 Bấm vào ảnh để xem kích thước lớn",
+      "common.closeZoomAria": "Đóng ảnh phóng to",
 
-      "cap.p3.title": "Thực thi Sản phẩm, Nội dung số & Thu hút người dùng",
-      "cap.p3.body":
-        "Nghiên cứu nhu cầu người dùng &amp; đối thủ, viết <strong>PRD / User Stories</strong>, rà soát UX đa thiết bị. Kết hợp nền tảng Công nghệ Giáo dục &amp; Truyền thông để sản xuất nội dung đa phương tiện (audio, storytelling, gamification) giữ chân người dùng.",
-      "cap.p3.b1": "User/Competitor Research, PRD/Backlog & Cross-device UX review",
-      "cap.p3.b2": "Sản xuất trải nghiệm Storytelling, Podcast, Gamification & Microcopy",
-      "cap.p3.b3": "Đo lường phản hồi, A/B testing & cải tiến dựa trên hành vi thật",
+      "bio.num": "SẢN PHẨM 01",
+      "bio.cat": "Nền tảng EdTech & Trợ lý học tập AI",
+      "bio.role": "Tự thực hiện trọn vẹn (Solo End-to-End)",
+      "bio.tabLive": "Giao diện + BiopetAI",
+      "bio.tabLanding": "Trang chủ Khóa học",
+      "bio.tabSim": "Thử hỏi BiopetAI",
+      "bio.img1Alt": "Giao diện thực tế BioLearn 10 cùng khung trò chuyện trợ lý BiopetAI",
+      "bio.img2Alt": "Giao diện giới thiệu lộ trình học Sinh học 10 trực quan trên BioLearn 10",
+      "bio.simBadge": "MÔ PHỎNG TRỢ LÝ TRONG SẢN PHẨM",
+      "bio.simTitle": "BiopetAI · Trợ lý Sinh học 10",
+      "bio.simTry": "Bấm thử câu hỏi để xem phong cách phản hồi mình thiết kế:",
+      "bio.q1": "Vì sao ATP là đồng tiền năng lượng?",
+      "bio.q2": "Mẹo phân biệt nguyên phân & giảm phân?",
+      "bio.q3": "Xem System Prompt thật của BiopetAI",
+      "bio.title":
+        "BioLearn 10 — Biến kiến thức Sinh học trừu tượng thành luồng học trực quan có AI đồng hành",
+      "bio.summary":
+        "Sinh học lớp 10 có rất nhiều khái niệm vi mô khó hình dung như cấu trúc DNA, chu kỳ tế bào hay chuyển hóa năng lượng. Khi xây dựng <strong>BioLearn 10</strong>, mình không muốn làm một kho chứa văn bản tĩnh, mà thiết kế một hành trình học liền mạch: nơi học sinh vừa xem bài giảng chia nhỏ trực quan, vừa làm quiz kiểm tra hiểu bài, vừa có trợ lý <strong>BiopetAI</strong> túc trực ở góc màn hình để giải đáp mọi thắc mắc ngay lập tức.",
+      "bio.h1": "✦ Bài học 4 chế độ (Nội dung · Video · Tóm tắt · Quiz)",
+      "bio.h2": "✦ Trợ lý BiopetAI tích hợp Gemini 2.5 Flash",
+      "bio.h3": "✦ Không gian riêng cho Học sinh, Phụ huynh & Quản trị",
+      "bio.h4": "✦ Học liệu PDF, Slide & Thư viện mở xem thử",
+      "bio.s1.kicker": "01 · GÓC NHÌN SẢN PHẨM & TRẢI NGHIỆM",
+      "bio.s1.title": "Chia nhỏ nhận thức để học sinh không bị ngợp",
+      "bio.s1.body":
+        "Thay vì dồn toàn bộ lý thuyết vào một trang cuộn dài, mình tách trình xem bài học (<code>LessonViewer</code>) thành các thẻ chuyển đổi gọn gàng: đọc ý chính từng đoạn, xem hình/video minh họa, lướt bảng tóm tắt rồi làm ngay bài <code>StudentQuiz</code> chấm điểm trực tiếp. Khách mới vào cũng có ngay mục <em>Thư viện bài học mở</em> để trải nghiệm trước khi đăng nhập.",
+      "bio.s2.kicker": "02 · THIẾT KẾ NHÂN CÁCH AI & VIBE CODING",
+      "bio.s2.title": "BiopetAI hiểu câu hỏi đời thường, không máy móc",
+      "bio.s2.body":
+        "Mình thiết kế System Prompt riêng cho <code>BiopetAI</code> trên nền <code>gemini-2.5-flash</code>: chấp nhận cách đặt câu hỏi tự nhiên, ngắn gọn của học sinh mà không bắt bẻ cú pháp; giải thích bằng ví dụ đời sống và nhẹ nhàng đính chính khi người học hiểu nhầm khái niệm. Trong quá trình dựng web, mình kết hợp <strong>Claude Code, Cursor, Google Antigravity</strong> để tăng tốc viết component và kết nối REST API.",
+      "bio.s3.kicker": "03 · DẤU ẤN CHỈN CHU & KIỂM THỬ THỰC TẾ",
+      "bio.s3.title": "Chăm chút cả khi mạng chậm hoặc dữ liệu lỗi",
+      "bio.s3.body":
+        "Mình đặc biệt chú trọng trải nghiệm thực tế ngoài đời: bổ sung hiệu ứng khung chờ <code>CourseSkeleton</code> khi tải danh sách khóa học, thiết kế dữ liệu bài học dự phòng (fallback) để giao diện không bao giờ trắng trang nếu server phản hồi trễ, đồng thời tự kiểm thử toàn bộ luồng API và hiển thị trên cả máy tính lẫn điện thoại.",
 
-      "prod.eyebrow": "SẢN PHẨM LIVE & BÓC TÁCH QUY TRÌNH XÂY DỰNG",
-      "prod.title": "Sản phẩm tự tay Ship & Hệ thống AI thực chiến",
-      "prod.desc":
-        "Bấm trực tiếp vào các tab trên mỗi thẻ dự án để xem ảnh giao diện thật (click vào ảnh để phóng to toàn màn hình), thử tương tác AI và đọc cách mình kết hợp AI cùng quyết định Product thủ công.",
-      "prod.zoomHint": "🔍 Click ảnh để phóng to",
-      "prod.openLive": "Mở Website Live ↗",
-      "prod.openRepo": "Xem GitHub Repo ↗",
-      "tabs.product": "Bài toán & UX Flow",
-      "tabs.ai": "Đòn bẩy AI & Prompt",
-      "tabs.tech": "Kiến trúc & Làm chủ",
+      "quyt.num": "SẢN PHẨM 02",
+      "quyt.cat": "Không gian Kể chuyện số, Podcast & Rèn luyện EQ",
+      "quyt.role": "Ý tưởng, Thiết kế UX/Nội dung & Phát triển Web",
+      "quyt.tabHome": "Trang chủ",
+      "quyt.tabPodcast": "Trình phát Podcast",
+      "quyt.tabChapter": "Chương Xuân",
+      "quyt.img1Alt": "Trang chủ Nhật Ký Quả Quýt với hình ảnh quả quýt và thanh điều hướng 4 mùa",
+      "quyt.img2Alt": "Giao diện trình phát Podcast Lời chào từ mầm xanh với hiệu ứng sóng âm",
+      "quyt.img3Alt": "Thẻ mở đầu Chương Xuân: Mầm Quýt Trong Sân Nhà",
+      "quyt.title":
+        "Nhật Ký Quả Quýt — Góc trú ẩn số dịu dàng dẫn dắt người trẻ lắng nghe cảm xúc qua 4 mùa",
+      "quyt.summary":
+        'Lấy cảm hứng từ ẩn dụ <em>“Khi đời ném cho ta những quả quýt chua — học cách thưởng thức từng múi, vắt lấy hương thơm và hong khô những vết thương”</em>, <strong>Nhật Ký Quả Quýt</strong> thể hiện rõ nhất gu thẩm mỹ và phong cách kể chuyện bằng sản phẩm của mình. Không phải một trang blog tĩnh, đây là hành trình tương tác đa giác quan đi qua <strong>Xuân – Hạ – Thu – Đông</strong> kết hợp âm thanh, câu chuyện, trắc nghiệm tâm lý và nhật ký cá nhân.',
+      "quyt.h1": "✦ Vào thẳng trải nghiệm (Zero-Friction, không rào cản đăng ký)",
+      "quyt.h2": "✦ Podcast chữa lành kèm thanh sóng âm & thực hành 3 bước",
+      "quyt.h3": "✦ Trắc nghiệm Bản đồ Cảm xúc (EQ Test) chấm điểm đa chiều",
+      "quyt.h4": "✦ Sổ tay Nhật ký nền giấy & Bảng chia sẻ cộng đồng ẩn danh",
+      "quyt.s1.kicker": "01 · THIẾT KẾ NHỊP ĐIỆU CẢM XÚC",
+      "quyt.s1.title": "Từ lắng nghe thụ động đến chủ động giãi bày",
+      "quyt.s1.body":
+        "Mình sắp xếp luồng trải nghiệm trong mỗi mùa theo đúng tâm lý mở lòng tự nhiên: mở đầu bằng <em>Podcast chữa lành</em> và <em>Truyện ngắn</em> để làm dịu tâm trí → bước sang <em>Nghe có hướng dẫn 3 bước</em> (Nhận diện · Gọi tên cảm xúc · Hồi phục) → tự khám phá bản thân qua <em>Bài Test EQ có đếm giờ</em> → cuối cùng viết lại suy nghĩ vào <em>Sổ Nhật ký</em> hoặc chia sẻ lên bức tường cộng đồng dưới tên ẩn danh dễ thương (như <em>Cáo Cam Xanh, Vịt Con Ánh Sao</em>).",
+      "quyt.s2.kicker": "02 · ỨNG DỤNG AI & GIỮ CHẤT GIỌNG CON NGƯỜI",
+      "quyt.s2.title": "AI dựng khung logic, con người thổi hồn từng câu chữ",
+      "quyt.s2.body":
+        "Mình dùng AI để hỗ trợ phân rã chủ đề tâm lý 4 mùa trong <code>seasonsData.ts</code>, xây dựng thuật toán tính điểm bài trắc nghiệm đảo chiều (<code>reversed scoring</code>) và tăng tốc dựng các component tương tác bằng <strong>Vibe Coding</strong>. Tuy nhiên, toàn bộ lời dẫn, câu hỏi gợi mở và phản hồi vỗ về đều được mình <strong>tự tay viết và gọt giũa lại</strong> để giữ sự ấm áp, chân thật, tuyệt đối không mang cảm giác máy móc.",
+      "quyt.s3.kicker": "03 · GU THẨM MỸ & KIẾN TRÚC KHÔNG RÀO CẢN",
+      "quyt.s3.title": "Ấm áp về thị giác, mượt mà về kỹ thuật",
+      "quyt.s3.body":
+        "Bảng màu kem ấm <code>#FFF9F0</code> kết hợp sắc cam quýt <code>#F26622</code> và cặp font biên tập <em>Playfair Display</em> – <em>Be Vietnam Pro</em> tạo cảm giác như đang lật mở một cuốn sổ tay thật. Ở tầng dưới, mình dùng <code>Firebase Anonymous Auth</code> kết hợp <code>Cloud Firestore</code> theo thời gian thực để người dùng lưu nhật ký cá nhân ngay lập tức mà không bị làm phiền bởi bước tạo tài khoản phức tạp.",
 
-      "prod.bio.viewLiveAi": "App + BiopetAI",
-      "prod.bio.viewUi": "Landing UI",
-      "prod.bio.viewAi": "Thử Prompt AI",
-      "prod.bio.domain": "AI-Integrated EdTech Platform",
-      "prod.bio.summary":
-        "Nền tảng học tập số Sinh học lớp 10 tích hợp trợ lý <strong>BiopetAI (Gemini 2.5 Flash)</strong> giải đáp kiến thức theo ngữ cảnh tự nhiên ngay trên màn hình học, đi kèm hệ thống khóa học, học liệu PDF, quiz tương tác và dashboard phân quyền.",
-      "prod.bio.simWelcome":
-        "Xin chào! Mình là BiopetAI 🌱 Hỏi mình bất kỳ khái niệm Sinh học 10 nào theo cách tự nhiên nhất nhé!",
-      "prod.bio.simTry": "Thử câu hỏi mẫu của học sinh:",
-      "prod.bio.q1": "Vì sao ATP là đồng tiền năng lượng?",
-      "prod.bio.q2": "Phân biệt nguyên phân & giảm phân?",
-      "prod.bio.q3": "Xem System Prompt thật trong repo",
-      "prod.bio.t1.b1":
-        "<strong>Nỗi đau người học:</strong> Sinh học 10 giàu khái niệm trừu tượng (tế bào học, chuyển hóa, phân bào); tài liệu chữ thuần túy gây quá tải và thiếu phản hồi tức thì khi học sinh thắc mắc.",
-      "prod.bio.t1.b2":
-        "<strong>Luồng trải nghiệm khép kín:</strong> <em>Khám phá khóa học → Học bài trực quan &amp; tải PDF → Làm Quiz kiểm tra → Mở BiopetAI hỏi đáp ngay tại góc màn hình</em>.",
-      "prod.bio.t1.b3":
-        "<strong>Kiến trúc đa vai trò:</strong> Thiết kế page-mapping rõ ràng cho khách truy cập, Học sinh, Phụ huynh theo dõi chuyên cần/điểm số và Admin quản trị khóa học.",
-      "prod.bio.t2.b1":
-        "<strong>Thiết kế System Prompt cho BiopetAI:</strong> Cấu hình REST controller gọi <code>gemini-2.5-flash</code> kèm ngữ cảnh hội thoại — định hướng AI hiểu câu hỏi đời thường của học sinh, giải thích bằng ví dụ gần gũi và sửa sai nhẹ nhàng không máy móc.",
-      "prod.bio.t2.b2":
-        "<strong>Vibe Coding tăng tốc thực thi:</strong> Phối hợp <strong>Claude Code, Cursor, Google Antigravity</strong> để dựng hệ thống UI component, cấu trúc hóa học liệu chương bài và debug luồng API/Database.",
-      "prod.bio.t3.b1":
-        "<strong>Full-stack thực tế:</strong> React 19 + Tailwind CSS + Framer Motion + Recharts (Frontend); Node.js/Express + PostgreSQL/Supabase + JWT Auth + Multer (Backend).",
-      "prod.bio.t3.b2":
-        "<strong>Quyết định Product thủ công:</strong> Tự chủ phân cấp thông tin học liệu, kiểm soát trạng thái loading/error khi gọi LLM API, quản lý Git và triển khai lên Render.",
+      "style.eyebrow": "PHONG CÁCH CÁ NHÂN & DẤU ẤN RIÊNG",
+      "style.title": "Bốn nguyên tắc định hình mọi sản phẩm mình làm ra",
+      "style.desc":
+        "Dù xây dựng công cụ học tập hay sản phẩm nội dung sáng tạo, đây là cách mình tư duy và đặt dấu ấn cá nhân vào từng màn hình.",
+      "style.c1.title": "Rõ ràng về cấu trúc, dịu dàng về cảm xúc",
+      "style.c1.body":
+        "Mình ghét những giao diện rối rắm bắt người dùng phải đoán xem cần bấm vào đâu. Mình luôn ưu tiên khoảng thở rộng, phân cấp chữ rõ ràng, dẫn dắt từng bước nhỏ và ngôn từ gần gũi.",
+      "style.c2.title": "AI là chất xúc tác tốc độ, không phải cái cớ cho sự hời hợt",
+      "style.c2.body":
+        "Mình sử dụng thành thạo các AI coding agents và LLM để rút ngắn thời gian từ ý tưởng đến bản mẫu chạy được xuống gấp nhiều lần — nhưng luôn tự kiểm duyệt logic sản phẩm, viết lại nội dung chưa tự nhiên và tinh chỉnh từng chi tiết giao diện.",
+      "style.c3.title": "Ám ảnh với trải nghiệm thực tế & các tình huống biên",
+      "style.c3.body":
+        "Một sản phẩm chỉ thực sự hoàn chỉnh khi nó xử lý đẹp cả lúc người dùng nhập rỗng, lúc API phản hồi chậm hay khi mở trên màn hình điện thoại nhỏ. Mình luôn kiểm thử kỹ từng luồng trước khi bấm nút xuất bản.",
+      "style.c4.title": "Kết hợp Tư duy Sản phẩm, Nội dung & Kỹ thuật",
+      "style.c4.body":
+        "Điểm giao thoa mình yêu thích nhất của vị trí <strong>AI Builder</strong> là không bị đóng khung: vừa được nghiên cứu tâm lý người dùng, vừa sáng tạo nội dung/hội thoại AI, vừa trực tiếp dựng thành sản phẩm sống động trên trình duyệt.",
 
-      "prod.quyt.viewHome": "Trang chủ",
-      "prod.quyt.viewPodcast": "Podcast Player",
-      "prod.quyt.viewStory": "Chương Xuân",
-      "prod.quyt.domain": "Interactive EQ, Podcast & Digital Journal",
-      "prod.quyt.summary":
-        "Nền tảng kể chuyện số, rèn luyện trí tuệ cảm xúc (EQ) và viết nhật ký phản chiếu theo lộ trình <strong>4 mùa Xuân – Hạ – Thu – Đông</strong>: kết hợp <strong>Podcast chữa lành có waveform</strong>, truyện ngắn tương tác, bài trắc nghiệm Bản đồ Cảm xúc và bảng chia sẻ ẩn danh cùng cộng đồng.",
-      "prod.quyt.t1.b1":
-        "<strong>Zero-Friction Onboarding:</strong> Mở thẳng vào hành trình trải nghiệm mà không chặn người dùng bằng form đăng ký nặng nề (sử dụng phiên ẩn danh Firebase kết hợp lưu trữ cá nhân), tối ưu tỷ lệ chạm nội dung ngay từ giây đầu.",
-      "prod.quyt.t1.b2":
-        "<strong>Luồng cảm xúc đa phương tiện:</strong> Dẫn dắt nhịp nhàng từ <em>Nghe Podcast có hướng dẫn → Đọc truyện ngắn ẩn dụ → Làm bài Test EQ 20 câu (thang Likert) → Viết nhật ký &amp; chia sẻ ẩn danh</em>.",
-      "prod.quyt.t1.b3":
-        "<strong>Thẩm mỹ biên tập (Product Taste):</strong> Phối hợp font <em>Playfair Display</em> &amp; <em>Be Vietnam Pro</em>, bảng màu kem ấm <code>#FFF9F0</code> – cam quýt <code>#F26622</code> và chuyển cảnh mượt trên mọi kích thước màn hình.",
-      "prod.quyt.t2.b1":
-        "<strong>Thiết kế Nội dung &amp; Tương tác với AI:</strong> Ứng dụng AI để phân rã khung năng lực EQ thành 4 chương mùa, lên bộ câu hỏi trắc nghiệm phản chiếu và các gợi ý thực hành chữa lành ngắn gọn.",
-      "prod.quyt.t2.b2":
-        "<strong>Vibe Coding + Giữ chất giọng con người:</strong> Dùng AI coding agents dựng nhanh các module phức tạp (AudioPlayer, EQTest có đồng hồ đếm ngược, JournalModal, StatusFeed), sau đó <strong>tự biên tập lại từng câu chữ</strong> để giữ trọn cảm xúc tự nhiên, không sáo rỗng.",
-      "prod.quyt.t3.b1":
-        "<strong>Tech Stack hiện đại:</strong> React 19 + TypeScript + Vite 6 + Tailwind CSS v4 + Motion (Framer Motion) + Firebase Auth &amp; Cloud Firestore.",
-      "prod.quyt.t3.b2":
-        "<strong>Quyết định kỹ thuật tự chủ:</strong> Tách dữ liệu mùa có cấu trúc trong <code>seasonsData.ts</code> để dễ mở rộng, thiết lập Firestore Rules cho StatusFeed ẩn danh và triển khai tự động trên Netlify.",
+      "proc.eyebrow": "QUY TRÌNH SÁNG TẠO & THỰC THI",
+      "proc.title": "Cách mình biến một ý tưởng thô thành sản phẩm hoàn chỉnh",
+      "proc.s1.title": "Thấu cảm & Gói gọn bài toán",
+      "proc.s1.body":
+        "Đặt mình vào vị trí người dùng thật, quan sát điểm gây nản lòng và chốt giá trị cốt lõi cần giải quyết ngay trong phiên bản đầu tiên.",
+      "proc.s2.title": "Phác thảo Luồng UX & Kịch bản AI",
+      "proc.s2.body":
+        "Sắp xếp kiến trúc thông tin, nhịp điệu màn hình, giọng điệu nội dung cùng System Prompt và quy tắc phản hồi cho AI.",
+      "proc.s3.title": "Vibe Coding & Lắp ghép hệ thống",
+      "proc.s3.body":
+        "Phối hợp Claude Code, Cursor, Google Antigravity để dựng nhanh giao diện, kết nối cơ sở dữ liệu, API và tinh chỉnh thẩm mỹ.",
+      "proc.s4.title": "Kiểm thử tỉ mỉ & Đưa lên Live",
+      "proc.s4.body":
+        "Rà soát lỗi giao diện đa thiết bị, kiểm tra API bằng Postman, thử các câu hỏi khó cho AI rồi triển khai lên môi trường thật.",
 
-      "comm.eyebrow":
-        "CASE THỰC CHIẾN DOANH NGHIỆP · MASSKO TECHNOLOGY (MASSCOM VIETNAM JSC)",
-      "comm.title":
-        "Thiết kế AI Agent, Memory & PO Support trên 3 Thiết bị Tiêu dùng Thông minh",
-      "comm.badge": "✓ 2 Thiết bị đã Ra mắt Thương mại",
-      "comm.c1.title": "Kịch bản hội thoại đa lượt tự nhiên",
-      "comm.c1.body":
-        "Thiết kế luồng hội thoại đa lượt và kịch bản tương tác bám sát tâm lý, thói quen sinh hoạt hàng ngày của người dùng trên các thiết bị phần cứng tích hợp AI Agent.",
-      "comm.c2.title": "Kiến trúc System Prompt & Bộ nhớ người dùng",
-      "comm.c2.body":
-        "Xây dựng System Prompt, định hình Persona, cấu trúc lưu trữ User Memory và tinh chỉnh Intent / Action Triggers giúp AI phản hồi cá nhân hóa theo ngữ cảnh.",
-      "comm.c3.title": "Bộ dữ liệu kiểm thử, QA & Tài liệu ra mắt",
-      "comm.c3.body":
-        "Phát triển bộ test dataset Intent/Lệnh điều khiển/Q&A sát mẫu giọng nói thực tế; hỗ trợ PO viết tài liệu yêu cầu, review UX trên 3 thiết bị và biên soạn cẩm nang vận hành cho 2 thiết bị thương mại.",
-
-      "exp.eyebrow": "HÀNH TRÌNH THỰC CHIẾN & NỀN TẢNG",
-      "exp.title": "Kinh nghiệm làm việc, Học vấn & Giải thưởng",
-      "exp.r1.tag": "AI Agent & PO Support",
-      "exp.r1.b1":
-        "Thiết kế luồng hội thoại đa lượt, System Prompt, Persona và cấu trúc User Memory cho các thiết bị tiêu dùng tích hợp AI Agent.",
-      "exp.r1.b2":
-        "Xây dựng bộ dữ liệu kiểm thử Intent, Action-command & Q&A bao phủ đa dạng mẫu câu giao tiếp thực tế nhằm nâng độ chính xác nhận diện và thực thi tác vụ.",
-      "exp.r1.b3":
-        "Phối hợp cùng đội Dev & Design ở vai trò PO Support để viết tài liệu yêu cầu sản phẩm, review UX đầu-cuối trên 3 thiết bị AI, trực tiếp test QA và biên soạn hướng dẫn sử dụng/vận hành cho 2 thiết bị đã ra mắt.",
-      "exp.r2.tag": "Web & Vibe Coding",
-      "exp.r2.b1":
-        "Phát triển tính năng web và giao diện người dùng responsive bằng HTML5, CSS3, JavaScript, SQL cơ bản và tích hợp REST API bên thứ ba.",
-      "exp.r2.b2":
-        "Áp dụng quy trình Vibe Coding với AI coding agents (Claude, Google Antigravity, Codex) kết hợp Git/GitHub để đẩy nhanh tốc độ dựng UI, chủ động review và debug code do AI sinh ra.",
-      "exp.r3.tag": "Gamification & UX",
-      "exp.r3.b1":
-        "Tái thiết kế và số hóa các chương trình đào tạo truyền thống sang định dạng trực tuyến có hệ thống, xây dựng tính năng tương tác Gamification giúp tăng mức độ gắn kết và trải nghiệm người học.",
-
-      "cred.eduTag": "HỌC VẤN",
-      "cred.uni": "Trường Đại học Giáo dục – ĐHQG Hà Nội",
-      "cred.major": "Cử nhân Quản trị Công nghệ Giáo dục · 2022 – 2026",
-      "cred.honorTag": "GIẢI THƯỞNG & NGOẠI NGỮ",
-      "cred.h1.title": "🏆 Giải Nhì Nghiên cứu Khoa học cấp Trường (2025)",
-      "cred.h1.desc":
-        'Đề tài: "Nâng cao năng lực số cho sinh viên thông qua hoạt động CLB Công nghệ Giáo dục" — ĐH Giáo dục, ĐHQGHN.',
-      "cred.h2.title": "🇬🇧 Tiếng Anh Aptis ESOL – B2 CEFR (2026)",
-      "cred.h2.desc":
-        "Cấp bởi Hội đồng Anh (British Council) — đọc tài liệu kỹ thuật, viết PRD & làm chủ hệ sinh thái AI quốc tế.",
-      "cred.h3.title": "🇨🇳 Tiếng Trung HSK 4 & HSKK Trung cấp (2025)",
-      "cred.h3.desc":
-        "Lợi thế lớn khi benchmark nhanh xu hướng AI apps, video/creative tools và thị trường đa quốc gia.",
-      "cred.actTag": "HOẠT ĐỘNG & TRUYỀN THÔNG",
-      "cred.a1.title": "Ủy viên BCH Đoàn Khoa Công nghệ Giáo dục (2023 – 2026)",
-      "cred.a1.desc":
-        "Tổ chức sự kiện học thuật, truyền thông và thúc đẩy phong trào sinh viên toàn khoa.",
-      "cred.a2.title": "Ban Truyền thông – CLB Công nghệ Giáo dục (2024 – 2026)",
-      "cred.a2.desc":
-        "Sản xuất nội dung số, khám phá ứng dụng AI trong học tập và truyền thông đa phương tiện.",
-
-      "wf.eyebrow": "VÒNG LẶP THỰC THI CỦA MÌNH",
-      "wf.title": "Quy trình 5 bước từ Insight đến Sản phẩm Vận hành Thật",
-      "wf.desc":
-        "AI giúp mình rút ngắn khoảng cách từ ý tưởng đến bản chạy thử xuống tính bằng giờ; tư duy Product và kiểm thử thủ công giữ cho sản phẩm đi đúng hướng.",
-      "wf.s1.title": "Insight & Chọn bài toán",
-      "wf.s1.body":
-        "Tìm hiểu nhu cầu người dùng, phân tích đối thủ & xu hướng để xác định giá trị cốt lõi cần kiểm chứng.",
-      "wf.s2.title": "UX Flow, PRD & Prompt Spec",
-      "wf.s2.body":
-        "Thiết kế luồng màn hình, viết User Stories và xây dựng System Prompt / Memory / Intent rõ ràng.",
-      "wf.s3.title": "Vibe-Code & Dựng Automation",
-      "wf.s3.body":
-        "Dùng Claude Code, Cursor, Antigravity, n8n dựng nhanh MVP, kết nối Auth, Database và LLM API.",
-      "wf.s4.title": "Review Code & Agent QA",
-      "wf.s4.body":
-        "Kiểm tra chất lượng code AI tạo ra, rà soát UX đa thiết bị và chạy bộ test dataset bắt lỗi biên.",
-      "wf.s5.title": "Ship, Đo lường & Lặp vòng",
-      "wf.s5.body":
-        "Triển khai thực tế, lắng nghe dữ liệu hành vi & phản hồi người dùng để tối ưu liên tục.",
-
-      "sk.g1": "Vibe Coding & AI Automation",
-      "sk.g2": "Product, Agent UX & Content",
-      "sk.g3": "Technical & Design Stack",
-
-      "ct.eyebrow": "SẴN SÀNG ĐỒNG HÀNH FULL-TIME TẠI HÀ NỘI",
-      "ct.title": "Cùng biến ý tưởng tiếp theo thành sản phẩm AI có người dùng thật.",
+      "ct.eyebrow": "KẾT NỐI CÙNG MÌNH",
+      "ct.title": "Cùng trò chuyện về sản phẩm, ý tưởng mới và cách ứng dụng AI thực chiến.",
       "ct.desc":
-        "Mình rất hào hứng được trao đổi sâu hơn về quy trình Vibe Coding, kinh nghiệm thiết kế AI Agent & PO Support tại Massko, hoặc bắt tay ngay vào bài test thực chiến cùng đội ngũ.",
-      "ct.emailBtn": "Gửi Email ngay",
-      "ct.cvBtn": "Mở CV (PDF) ↗",
+        "Nếu phong cách làm sản phẩm của mình phù hợp với tinh thần đội ngũ bạn đang tìm kiếm cho vị trí <strong>AI Builder / AI Product Builder</strong>, mình rất sẵn sàng trao đổi trực tiếp hoặc bắt tay thực hiện bài thử thách sản phẩm bất cứ lúc nào!",
+      "ct.emailBtn": "Gửi Email cho Bảo",
+      "ct.callBtn": "Gọi trực tiếp: 0975 457 725",
       "ct.copyEmail": "Sao chép Email",
-      "ct.copyPhone": "Sao chép SĐT: 0975 457 725",
+      "ct.copyPhone": "Sao chép Số điện thoại",
+      "ct.nameLabel": "Họ và tên",
+      "ct.dobLabel": "Ngày sinh",
       "ct.phoneLabel": "Điện thoại",
-      "ct.locLabel": "Khu vực",
-      "ct.locVal": "Hoàng Mai, Hà Nội (Full-time On-site)",
+      "ct.locLabel": "Nơi ở hiện tại",
 
-      "footer.copy": "© 2026 Nguyễn Ngọc Bảo · AI Product Builder Portfolio.",
-      "footer.top": "Lên đầu trang ↑"
+      "footer.copy": "© 2026 Nguyễn Ngọc Bảo · Portfolio Sản phẩm Cá nhân.",
+      "footer.top": "Về đầu trang ↑"
     }
   },
 
   en: {
-    metaTitle: "Nguyen Ngoc Bao | AI Product Builder Portfolio",
+    metaTitle: "Nguyen Ngoc Bao | Personal Product Portfolio — AI Product Builder",
     metaDesc:
-      "Portfolio of Nguyen Ngoc Bao — Product-minded AI Builder spanning Rapid Prototyping (Vibe Coding), AI Agent Conversation & Memory Design, PO Support, and Full-stack Web MVPs.",
+      "Personal product portfolio of Nguyen Ngoc Bao (Born Nov 22, 2004) — AI Product Builder showcasing shipped web products, user experience craft, and AI-powered creation.",
     copiedToast: "Copied to clipboard!",
+    simWelcome:
+      "Hi! I'm BiopetAI 🌱 Ask me any Grade 10 Biology concept in your own natural words!",
     strings: {
-      "nav.role": "AI Product Builder",
-      "nav.capabilities": "Core Pillars",
-      "nav.products": "Live Products",
-      "nav.experience": "Experience",
-      "nav.workflow": "Build Loop",
-      "nav.contact": "Contact",
-      "nav.hire": "Let's Talk",
+      "person.name": "Nguyen Ngoc Bao",
+      "person.role": "AI Product Builder",
+      "person.dobChip": "🎂 Nov 22, 2004",
+      "person.locChip": "📍 Hanoi, Vietnam",
+      "person.dobFull": "November 22, 2004 (22/11/2004)",
+      "person.locFull": "Hoang Mai, Hanoi, Vietnam",
 
-      "hero.badge": "Available Full-time in Hanoi · AI Builder / AI Product Builder",
+      "nav.topAria": "Back to top",
+      "nav.mainAria": "Main navigation",
+      "nav.langAria": "Switch language between Vietnamese and English",
+      "nav.themeAria": "Toggle Light and Dark theme",
+      "nav.menuAria": "Open navigation menu",
+      "nav.works": "Featured Works",
+      "nav.style": "Personal Style",
+      "nav.process": "How I Build",
+      "nav.contact": "Connect",
+      "nav.cta": "View Works ↓",
+
+      "hero.kicker": "PERSONAL PRODUCT PORTFOLIO · AI PRODUCT BUILDER",
       "hero.title":
-        'Turning user insights into <span class="text-gradient">shipped AI products</span> — from System Prompts & UX Flows to working MVPs.',
+        'I craft <span class="text-gradient">expressive, human-centered digital products</span> that actually ship — powered by AI.',
       "hero.lead":
-        "I am a <strong>Product-minded AI Builder</strong> with 1 year of practical experience spanning <strong>AI Agent Conversation Design &amp; PO Support</strong> (across 3 AI-integrated consumer devices at Massko), <strong>Vibe Coding &amp; Web Development</strong>, and <strong>Interactive Content &amp; UX Execution</strong>. I leverage AI to ship fast while owning product logic, code quality, and end-to-end user experience.",
-      "hero.ctaPrimary": "Explore Shipped Products ↓",
-      "hero.ctaExp": "AI Agent Case @ Massko",
-      "hero.ctaCv": "View CV (PDF) ↗",
-      "hero.stackLabel": "AI BUILDER TOOLKIT",
+        "Hi, I'm <strong>Bao</strong>. Instead of stopping at static idea docs on paper, I love owning the complete journey of bringing a product to life: from uncovering real user frustrations, shaping intuitive UX flows, and crafting AI personas to <strong>Vibe Coding</strong>, testing every edge state, and shipping live.",
+      "hero.btnPrimary": "Explore Shipped Products ↓",
+      "hero.btnSecondary": "My Product Philosophy",
+      "hero.btnGhost": "Let's Connect",
+      "hero.toolkitLabel": "TOOLS I USE TO TURN IDEAS INTO WORKING PRODUCTS",
 
-      "profile.subtitle": "AI Product Builder · Rapid Prototyping & Agent UX",
-      "profile.loc": "Hoang Mai, Hanoi",
-      "metric.m1": "PO Support & Agent UX across 3 devices (2 commercially launched)",
-      "metric.m2": "Owned end-to-end solo from user problem → Vibe Coding → Deploy",
-      "metric.m3": "Hands-on in AI Conversation Design, Frontend & Digital Content",
-      "metric.m4": "2nd Prize University Research · VNU-UEd (GPA 3.3/4.0)",
+      "profile.cardAria": "Builder profile card",
+      "profile.imgAlt": "Illustrated portrait of Nguyen Ngoc Bao",
+      "profile.tag": "BUILDER IDENTITY",
+      "profile.tagline": "Storyteller through Product, UX & AI",
+      "profile.quote":
+        "“AI and technology let me move fast, but genuine empathy for users and care in every small detail are what make people stay.”",
+      "profile.d1.title": "Experience-First Taste",
+      "profile.d1.desc":
+        "Turning dense or abstract ideas into calm, visual, approachable journeys.",
+      "profile.d2.title": "Controlled Vibe Coding",
+      "profile.d2.desc":
+        "Shipping working MVPs fast while personally auditing logic, copy, and quality.",
 
-      "cap.eyebrow": "CORE VALUE I BRING TO THE TEAM",
-      "cap.title": "Three Pillars of a Product-Minded AI Generalist",
-      "cap.desc":
-        "Beyond static PRDs or isolated prompts — I connect real user needs, rapid working MVP execution, and disciplined AI system quality control.",
-      "cap.p1.title": "Controlled Vibe Coding & Rapid Prototyping",
-      "cap.p1.body":
-        "Rapidly turn product ideas into working web apps, features, and landing pages with <strong>Claude Code, Cursor, Google Antigravity, and Codex</strong> — backed by React/Node/SQL fundamentals to review, debug, and harden AI-generated code.",
-      "cap.p1.b1": "End-to-end MVP builds (UI/UX, Auth, REST APIs, Database, LLM)",
-      "cap.p1.b2": "Code auditing, edge-case debugging & graceful API fallbacks",
-      "cap.p1.b3": "Git/GitHub, GitLab workflows & cloud deploy (Vercel, Render, Netlify)",
+      "works.eyebrow": "SHIPPED CREATIONS & CASE STUDIES",
+      "works.title": "Two flagship products reflecting two sides of my product craft",
+      "works.desc":
+        "One is an <strong>AI-integrated learning platform</strong> making abstract science tangible in real time; the other is an <strong>interactive multimedia sanctuary (Podcast, Stories, EQ Assessments, Journaling)</strong> designed around human emotion. Both are live in production with full open repositories.",
 
-      "cap.p2.title": "AI Agent, System Prompt & Workflow Automation",
-      "cap.p2.body":
-        "Production experience designing <strong>multi-turn dialogues, Personas, User-Memory schemas</strong>, and action triggers for AI consumer devices, plus workflow automation using <strong>n8n, Mausbot</strong>, and LLM APIs.",
-      "cap.p2.b1": "System Prompts, Intent recognition & context-aware triggers",
-      "cap.p2.b2": "Real-world speech Intent, Action & Q&A evaluation datasets",
-      "cap.p2.b3": "Hands-on Agent QA testing across devices prior to launch",
+      "common.openLive": "Open Live Demo ↗",
+      "common.openRepo": "GitHub Source ↗",
+      "common.zoomHint": "🔍 Click image to view full size",
+      "common.closeZoomAria": "Close fullscreen image",
 
-      "cap.p3.title": "Product Execution, Digital Content & User Growth",
-      "cap.p3.body":
-        "Conduct user &amp; competitor research, author <strong>PRDs / User Stories</strong>, and review cross-device UX. Combine Educational Technology &amp; media skills to craft engaging storytelling, audio, and gamified experiences.",
-      "cap.p3.b1": "User/Competitor Research, PRD/Backlog & Cross-device UX review",
-      "cap.p3.b2": "Storytelling, Podcast experiences, Gamification & UX Microcopy",
-      "cap.p3.b3": "Feedback measurement, A/B testing & behavior-driven iteration",
+      "bio.num": "PRODUCT 01",
+      "bio.cat": "EdTech Platform & Embedded AI Study Assistant",
+      "bio.role": "Owned Solo End-to-End",
+      "bio.tabLive": "Live App + BiopetAI",
+      "bio.tabLanding": "Course Landing",
+      "bio.tabSim": "Try BiopetAI",
+      "bio.img1Alt": "Live BioLearn 10 interface alongside the embedded BiopetAI tutor panel",
+      "bio.img2Alt": "BioLearn 10 hero screen showcasing visual Grade 10 Biology modules",
+      "bio.simBadge": "IN-PRODUCT AI TUTOR PREVIEW",
+      "bio.simTitle": "BiopetAI · Grade 10 Biology Companion",
+      "bio.simTry": "Click a sample prompt to inspect how I designed its responses:",
+      "bio.q1": "Why is ATP called cellular energy currency?",
+      "bio.q2": "Easy trick to compare mitosis & meiosis?",
+      "bio.q3": "Inspect BiopetAI's real System Prompt",
+      "bio.title":
+        "BioLearn 10 — Turning abstract Biology concepts into a visual, AI-guided learning flow",
+      "bio.summary":
+        "Grade 10 Biology is filled with microscopic concepts like DNA replication, cell division, and bioenergetics. When creating <strong>BioLearn 10</strong>, I refused to build a static wall of textbook text — instead designing a continuous learning loop where students explore bite-sized visual lessons, test comprehension through instant quizzes, and ask <strong>BiopetAI</strong> questions right in the corner of their screen.",
+      "bio.h1": "✦ 4-Mode Lesson Viewer (Content · Video · Summary · Quiz)",
+      "bio.h2": "✦ Embedded BiopetAI Tutor powered by Gemini 2.5 Flash",
+      "bio.h3": "✦ Tailored views for Students, Parents & Course Admins",
+      "bio.h4": "✦ Downloadable PDFs, Slides & Open Preview Library",
+      "bio.s1.kicker": "01 · PRODUCT THINKING & UX FLOW",
+      "bio.s1.title": "Chunking cognitive load so learners never feel overwhelmed",
+      "bio.s1.body":
+        "Rather than dumping long lectures onto a single scrolling page, I structured <code>LessonViewer</code> into clean interactive modes: bite-sized paragraphs, embedded visual media, key takeaways, and an immediate <code>StudentQuiz</code> with live scoring. First-time visitors can also explore an <em>Open Lesson Library</em> before signing in.",
+      "bio.s2.kicker": "02 · AI PERSONA DESIGN & VIBE CODING",
+      "bio.s2.title": "A tutor that understands casual student questions naturally",
+      "bio.s2.body":
+        "I engineered a custom pedagogical System Prompt for <code>BiopetAI</code> on <code>gemini-2.5-flash</code>: accepting informal, imperfect student phrasing without rigid syntax demands, explaining ideas through everyday analogies, and gently correcting misconceptions. To build the full web platform, I orchestrated <strong>Claude Code, Cursor, and Google Antigravity</strong> across UI components and REST APIs.",
+      "bio.s3.kicker": "03 · PERSONAL CRAFT & REAL-WORLD QA",
+      "bio.s3.title": "Designing for slow networks and edge cases, not just the happy path",
+      "bio.s3.body":
+        "Real products face imperfect conditions: I built <code>CourseSkeleton</code> loading states, graceful fallback lesson content so the screen never goes blank if an API call lags, and thoroughly verified REST endpoints and responsive layouts across desktop and mobile.",
 
-      "prod.eyebrow": "LIVE PRODUCTS & BUILD BREAKDOWNS",
-      "prod.title": "Solo-Shipped Web Products & Production AI Systems",
-      "prod.desc":
-        "Switch tabs inside each project card to inspect real live screenshots (click any image to zoom fullscreen), test the AI prompt demo, and review my AI + manual product decisions.",
-      "prod.zoomHint": "🔍 Click image to zoom",
-      "prod.openLive": "Open Live Website ↗",
-      "prod.openRepo": "View GitHub Repo ↗",
-      "tabs.product": "Problem & UX Flow",
-      "tabs.ai": "AI Leverage & Prompt",
-      "tabs.tech": "Stack & Ownership",
+      "quyt.num": "PRODUCT 02",
+      "quyt.cat": "Digital Storytelling, Podcast & 4-Season EQ Sanctuary",
+      "quyt.role": "Concept, UX/Content Direction & Web Development",
+      "quyt.tabHome": "Home Screen",
+      "quyt.tabPodcast": "Podcast Player",
+      "quyt.tabChapter": "Spring Chapter",
+      "quyt.img1Alt": "Nhat Ky Qua Quyt home page featuring the tangerine metaphor and four-season navigation",
+      "quyt.img2Alt": "Healing podcast player interface with audio waveform scrubber",
+      "quyt.img3Alt": "Spring Chapter hero banner introducing self-awareness storytelling",
+      "quyt.title":
+        "Nhat Ky Qua Quyt (Tangerine Journal) — A calm 4-season digital space for emotional reflection",
+      "quyt.summary":
+        'Inspired by the metaphor <em>“When life hands you sour tangerines — savor each segment, press out the fragrance, and dry the wounds in warm sunlight”</em>, <strong>Nhat Ky Qua Quyt</strong> best represents my personal aesthetic and storytelling style. Far from a static blog, it guides young people through <strong>Spring – Summer – Autumn – Winter</strong> via ambient podcasts, short stories, EQ mapping quizzes, and personal journaling.',
+      "quyt.h1": "✦ Zero-Friction Entry (Instant experience without signup walls)",
+      "quyt.h2": "✦ Waveform Podcast Player & 3-Step Guided Reflection",
+      "quyt.h3": "✦ Multi-dimensional Emotional Mapping Quiz (EQ Test)",
+      "quyt.h4": "✦ Paper-textured Private Journal & Anonymous Community Wall",
+      "quyt.s1.kicker": "01 · EMOTIONAL RHYTHM & INTERACTION DESIGN",
+      "quyt.s1.title": "Pacing the journey from quiet listening to honest self-expression",
+      "quyt.s1.body":
+        "Each seasonal chapter follows a gentle psychological arc: starting with a <em>Healing Podcast</em> and <em>Short Story</em> to slow down the mind → moving into a <em>3-Step Guided Check-in</em> (Notice · Name the Emotion · Recover) → exploring a <em>Timed 20-Item EQ Assessment</em> → and finally writing in a <em>Private Notebook</em> or sharing anonymously on the community wall under playful aliases.",
+      "quyt.s2.kicker": "02 · AI LEVERAGE WITH AN AUTHENTIC HUMAN VOICE",
+      "quyt.s2.title": "AI structures the framework; human taste shapes every word",
+      "quyt.s2.body":
+        "I used AI to help structure the 4-season emotional framework in <code>seasonsData.ts</code>, implement <code>reversed scoring</code> logic for psychological assessments, and accelerate interactive UI components through <strong>Vibe Coding</strong>. Crucially, I <strong>personally wrote and refined all microcopy and reflection prompts</strong> so the product feels like a warm companion — never robotic.",
+      "quyt.s3.kicker": "03 · VISUAL AESTHETIC & FRICTIONLESS ARCHITECTURE",
+      "quyt.s3.title": "Editorial warmth on the surface, real-time cloud sync underneath",
+      "quyt.s3.body":
+        "Warm cream <code>#FFF9F0</code> paired with tangerine <code>#F26622</code> and <em>Playfair Display</em> typography evokes opening a physical journal. Under the hood, <code>Firebase Anonymous Auth</code> and real-time <code>Cloud Firestore</code> let visitors save private entries immediately without interrupting their emotional flow with registration forms.",
 
-      "prod.bio.viewLiveAi": "App + BiopetAI",
-      "prod.bio.viewUi": "Landing UI",
-      "prod.bio.viewAi": "Try AI Prompt",
-      "prod.bio.domain": "AI-Integrated EdTech Platform",
-      "prod.bio.summary":
-        "An AI-integrated Grade 10 Biology learning platform featuring <strong>BiopetAI (Gemini 2.5 Flash)</strong> for in-context natural Q&amp;A right on the study screen, structured courses, PDF resources, interactive quizzes, and role-based dashboards.",
-      "prod.bio.simWelcome":
-        "Hi! I'm BiopetAI 🌱 Ask me any Grade 10 Biology concept in plain language!",
-      "prod.bio.simTry": "Click a sample student question:",
-      "prod.bio.q1": "Why is ATP called energy currency?",
-      "prod.bio.q2": "Compare mitosis & meiosis?",
-      "prod.bio.q3": "Inspect real System Prompt in repo",
-      "prod.bio.t1.b1":
-        "<strong>User Pain Point:</strong> Grade 10 Biology is packed with abstract cellular &amp; genetic concepts; plain text overwhelms students without immediate tutor support.",
-      "prod.bio.t1.b2":
-        "<strong>Closed-Loop UX:</strong> <em>Browse Courses → Visual Lessons &amp; PDF downloads → Interactive Quiz → Ask BiopetAI in-screen</em>.",
-      "prod.bio.t1.b3":
-        "<strong>Multi-Role Architecture:</strong> Dedicated page-mapping for Public visitors, Students, Parents tracking attendance/scores, and Course Admins.",
-      "prod.bio.t2.b1":
-        "<strong>BiopetAI System Prompt Design:</strong> Built an Express controller calling <code>gemini-2.5-flash</code> with conversation history — tuned to understand informal student questions, explain via relatable analogies, and gently fix misconceptions.",
-      "prod.bio.t2.b2":
-        "<strong>Vibe Coding Execution:</strong> Orchestrated <strong>Claude Code, Cursor, and Google Antigravity</strong> to build UI components, structure curriculum modules, and debug API/DB integration.",
-      "prod.bio.t3.b1":
-        "<strong>Full-stack Architecture:</strong> React 19 + Tailwind CSS + Framer Motion + Recharts (Frontend); Node.js/Express + PostgreSQL/Supabase + JWT Auth + Multer (Backend).",
-      "prod.bio.t3.b2":
-        "<strong>Manual Product Decisions:</strong> Owned lesson IA hierarchy, LLM latency/error states, Git workflows, and production deployment on Render.",
+      "style.eyebrow": "PERSONAL STYLE & BUILDER SIGNATURE",
+      "style.title": "Four principles that shape every product I create",
+      "style.desc":
+        "Whether building an educational tool or an emotional storytelling app, these principles define how I think and leave my personal mark.",
+      "style.c1.title": "Structural clarity paired with emotional warmth",
+      "style.c1.body":
+        "I dislike cluttered interfaces that force people to guess where to click. I prioritize generous breathing room, clear visual hierarchy, gentle step-by-step pacing, and human-friendly language.",
+      "style.c2.title": "AI as a creative multiplier, never an excuse for generic output",
+      "style.c2.body":
+        "I use AI coding agents and LLMs fluently to compress idea-to-prototype cycles dramatically — while personally owning product logic, rewriting generic AI phrasing, and polishing every visual detail.",
+      "style.c3.title": "Obsession with real-world states & edge cases",
+      "style.c3.body":
+        "A product is only truly finished when it handles empty inputs, slow API responses, and small mobile viewports gracefully. I test every flow thoroughly before shipping.",
+      "style.c4.title": "Bridging Product Thinking, Storytelling & Execution",
+      "style.c4.body":
+        "What excites me most as an <strong>AI Builder</strong> is working across boundaries: understanding user psychology, crafting engaging content and AI dialogues, and bringing the whole experience to life in the browser.",
 
-      "prod.quyt.viewHome": "Home UI",
-      "prod.quyt.viewPodcast": "Podcast Player",
-      "prod.quyt.viewStory": "Spring Chapter",
-      "prod.quyt.domain": "Interactive EQ, Podcast & Digital Journal",
-      "prod.quyt.summary":
-        "An interactive digital storytelling, Emotional Intelligence (EQ) coaching, and reflective journaling platform structured around <strong>4 Seasons (Spring – Summer – Autumn – Winter)</strong>: featuring a <strong>waveform Podcast player</strong>, short stories, EQ mapping quizzes, and an anonymous community mood feed.",
-      "prod.quyt.t1.b1":
-        "<strong>Zero-Friction Onboarding:</strong> Drops users straight into the experience without a heavy signup wall (using seamless Firebase anonymous sessions + personal journal persistence), maximizing immediate engagement.",
-      "prod.quyt.t1.b2":
-        "<strong>Multimedia Emotional Flow:</strong> Guides users naturally through <em>Guided Podcast Listening → Metaphorical Short Story → 20-Item Likert EQ Quiz → Personal Journal &amp; Anonymous Feed</em>.",
-      "prod.quyt.t1.b3":
-        "<strong>Editorial Product Taste:</strong> Pairs <em>Playfair Display</em> &amp; <em>Be Vietnam Pro</em> with warm cream <code>#FFF9F0</code> &amp; tangerine <code>#F26622</code> tones and fluid motion across desktop and mobile.",
-      "prod.quyt.t2.b1":
-        "<strong>AI-Assisted Content &amp; Interaction Design:</strong> Leveraged AI to break EQ competencies into 4 seasonal arcs, structure reflective assessment items, and draft guided mindfulness prompts.",
-      "prod.quyt.t2.b2":
-        "<strong>Vibe Coding + Human Voice Polish:</strong> Built interactive modules (AudioPlayer, timed EQTest, JournalModal, StatusFeed) with AI coding agents, then <strong>manually rewrote every line of Vietnamese copy</strong> to keep an authentic, deeply human tone.",
-      "prod.quyt.t3.b1":
-        "<strong>Modern Tech Stack:</strong> React 19 + TypeScript + Vite 6 + Tailwind CSS v4 + Motion + Firebase Auth &amp; Cloud Firestore.",
-      "prod.quyt.t3.b2":
-        "<strong>Technical Ownership:</strong> Architected extensible seasonal schemas in <code>seasonsData.ts</code>, configured Firestore rules for the anonymous StatusFeed, and shipped on Netlify.",
+      "proc.eyebrow": "CREATIVE & EXECUTION LOOP",
+      "proc.title": "How I turn a rough spark into a shipped product",
+      "proc.s1.title": "Empathize & Frame the Core Problem",
+      "proc.s1.body":
+        "Step into the user's shoes, spot friction points, and distill the single most meaningful outcome for the first working version.",
+      "proc.s2.title": "Shape UX Rhythm & AI Behavior",
+      "proc.s2.body":
+        "Map information architecture, screen transitions, tone of voice, System Prompts, and response guardrails.",
+      "proc.s3.title": "Vibe Code & Connect the Stack",
+      "proc.s3.body":
+        "Orchestrate Claude Code, Cursor, and Google Antigravity to build UI, wire databases and APIs, and refine motion polish.",
+      "proc.s4.title": "Test Edge Cases & Ship Live",
+      "proc.s4.body":
+        "Verify cross-device UI, validate APIs with Postman, stress-test AI prompts with real questions, and deploy live.",
 
-      "comm.eyebrow":
-        "COMMERCIAL PRODUCTION CASE · MASSKO TECHNOLOGY (MASSCOM VIETNAM JSC)",
-      "comm.title":
-        "AI Agent Conversation Design, Memory Architecture & PO Support Across 3 Smart Devices",
-      "comm.badge": "✓ 2 Devices Commercially Launched",
-      "comm.c1.title": "Natural Multi-Turn Dialogue Scripts",
-      "comm.c1.body":
-        "Designed multi-turn voice/chat dialogue flows aligned with user psychology and daily routines across AI-integrated consumer hardware.",
-      "comm.c2.title": "System Prompts, Persona & User Memory",
-      "comm.c2.body":
-        "Engineered system prompts, agent personas, and user-memory structures while refining intents and action triggers for personalized context-aware behavior.",
-      "comm.c3.title": "Eval Datasets, QA & Launch Documentation",
-      "comm.c3.body":
-        "Built real-world speech intent, command & Q&A evaluation datasets; supported PO requirements, cross-device UX reviews across 3 devices, QA testing, and user guides for 2 launched devices.",
-
-      "exp.eyebrow": "PRACTICAL JOURNEY & FOUNDATION",
-      "exp.title": "Work Experience, Education & Honors",
-      "exp.r1.tag": "AI Agent & PO Support",
-      "exp.r1.b1":
-        "Designed multi-turn dialogue flows, system prompts, agent personas, and user-memory structures across AI Agent-integrated consumer devices.",
-      "exp.r1.b2":
-        "Developed intent, action-command, and Q&A evaluation datasets covering diverse real-world speech patterns to improve recognition and task execution.",
-      "exp.r1.b3":
-        "Collaborated with Dev and Design teams in a PO support capacity to document requirements, review end-to-end UX across 3 AI devices, execute Agent QA, and author guides for 2 launched devices.",
-      "exp.r2.tag": "Web & Vibe Coding",
-      "exp.r2.b1":
-        "Built responsive web features and user interfaces using HTML5, CSS3, JavaScript, basic SQL, and third-party REST API integrations.",
-      "exp.r2.b2":
-        "Applied vibe coding workflows with AI coding agents (Claude, Google Antigravity, Codex) alongside Git/GitHub to accelerate UI delivery and review/debug AI-generated code.",
-      "exp.r3.tag": "Gamification & UX",
-      "exp.r3.b1":
-        "Redesigned and digitized traditional training programs into structured online formats, building interactive gamification features to boost learner engagement and UX.",
-
-      "cred.eduTag": "EDUCATION",
-      "cred.uni": "University of Education – Vietnam National University, Hanoi",
-      "cred.major": "B.A. in Educational Technology Management · 2022 – 2026",
-      "cred.honorTag": "HONORS & LANGUAGES",
-      "cred.h1.title": "🏆 Second Prize in University-Level Scientific Research (2025)",
-      "cred.h1.desc":
-        'Topic: "Enhancing digital competency for students through Educational Technology Club activities" — VNU University of Education.',
-      "cred.h2.title": "🇬🇧 Aptis ESOL – B2 Level CEFR (2026)",
-      "cred.h2.desc":
-        "Issued by British Council — fluent in reading technical docs, authoring PRDs, and operating global AI tools.",
-      "cred.h3.title": "🇨🇳 HSK 4 & HSKK Intermediate Chinese (2025)",
-      "cred.h3.desc":
-        "Strong advantage for benchmarking fast-moving AI apps, creative tools, and cross-border markets.",
-      "cred.actTag": "LEADERSHIP & MEDIA",
-      "cred.a1.title": "Committee Member – Faculty Youth Union (2023 – 2026)",
-      "cred.a1.desc":
-        "Organized faculty-wide academic events, student engagement initiatives, and communications.",
-      "cred.a2.title": "Communications Team – Educational Technology Club (2024 – 2026)",
-      "cred.a2.desc":
-        "Produced digital media and explored practical AI adoption in modern learning experiences.",
-
-      "wf.eyebrow": "MY EXECUTION LOOP",
-      "wf.title": "5-Step Loop from User Insight to Live Product",
-      "wf.desc":
-        "AI compresses idea-to-prototype time down to hours; product judgment and manual QA keep every release grounded in real user value.",
-      "wf.s1.title": "Insight & Problem Framing",
-      "wf.s1.body":
-        "Research user pain points, competitors & market trends to isolate the highest-leverage MVP scope.",
-      "wf.s2.title": "UX Flow, PRD & Prompt Spec",
-      "wf.s2.body":
-        "Design screen flows, write clear User Stories, and architect System Prompts, Memory & Intents.",
-      "wf.s3.title": "Vibe-Code & Wire Automation",
-      "wf.s3.body":
-        "Use Claude Code, Cursor, Antigravity & n8n to rapidly ship UI, Auth, Database, and LLM APIs.",
-      "wf.s4.title": "Code Review & Agent QA",
-      "wf.s4.body":
-        "Audit AI-generated code, review cross-device UX, and run evaluation datasets to catch edge cases.",
-      "wf.s5.title": "Ship, Measure & Iterate",
-      "wf.s5.body":
-        "Deploy live, track real user behavior & feedback, and iterate rapidly based on data.",
-
-      "sk.g1": "Vibe Coding & AI Automation",
-      "sk.g2": "Product, Agent UX & Content",
-      "sk.g3": "Technical & Design Stack",
-
-      "ct.eyebrow": "AVAILABLE FULL-TIME ON-SITE IN HANOI",
-      "ct.title": "Let's turn the next bold idea into an AI product real users love.",
+      "ct.eyebrow": "LET'S CONNECT",
+      "ct.title": "Let's talk about products, fresh ideas, and building with AI.",
       "ct.desc":
-        "Excited to walk through my Vibe Coding builds, AI Agent & PO Support work at Massko, or jump straight into a hands-on builder assignment with your team.",
-      "ct.emailBtn": "Send Email Now",
-      "ct.cvBtn": "Open CV (PDF) ↗",
+        "If my product sensibility and builder style resonate with what your team is looking for in an <strong>AI Builder / AI Product Builder</strong>, I'd love to chat or jump right into a hands-on product challenge!",
+      "ct.emailBtn": "Send Bao an Email",
+      "ct.callBtn": "Call Directly: 0975 457 725",
       "ct.copyEmail": "Copy Email",
-      "ct.copyPhone": "Copy Phone: 0975 457 725",
+      "ct.copyPhone": "Copy Phone Number",
+      "ct.nameLabel": "Full Name",
+      "ct.dobLabel": "Date of Birth",
       "ct.phoneLabel": "Phone",
-      "ct.locLabel": "Location",
-      "ct.locVal": "Hoang Mai, Hanoi (Full-time On-site)",
+      "ct.locLabel": "Current Location",
 
-      "footer.copy": "© 2026 Nguyen Ngoc Bao · AI Product Builder Portfolio.",
+      "footer.copy": "© 2026 Nguyen Ngoc Bao · Personal Product Portfolio.",
       "footer.top": "Back to top ↑"
     }
   }
@@ -424,45 +352,45 @@ const biopetSimulatorAnswers = {
   vi: {
     atp: {
       q: "Vì sao ATP được gọi là đồng tiền năng lượng của tế bào?",
-      a: "Bạn cứ hình dung thế này nhé 💡:\nTiền trong ngân hàng (như đường glucose, lipid) có mệnh giá lớn nhưng tế bào không 'tiêu lẻ' ngay được.\n\n• ATP giống như tiền lẻ tiêu trực tiếp: mọi hoạt động (co cơ, vận chuyển chất, tổng hợp protein) đều lấy năng lượng ngay khi bẻ gãy liên kết photphat cao năng của ATP → ADP.\n• Dùng xong lại 'nạp' lại cực nhanh nhờ hô hấp tế bào!",
+      a: "Bạn cứ hình dung thế này nhé 💡:\nTiền gửi tiết kiệm (như đường glucose, lipid) có giá trị lớn nhưng tế bào không 'tiêu lẻ' ngay được.\n\n• ATP giống như tiền mặt bỏ túi: mọi hoạt động sống (co cơ, vận chuyển chất, tổng hợp protein) đều lấy năng lượng tức thì khi bẻ gãy liên kết photphat cao năng (ATP → ADP).\n• Hay nhất là dùng xong, tế bào lại 'sạc' ADP thành ATP liên tục nhờ hô hấp tế bào!",
       isCode: false
     },
     mitosis: {
-      q: "Phân biệt nguyên phân và giảm phân sao cho dễ nhớ?",
-      a: "Mẹo nhớ nhanh trong 3 dòng cho bạn nè 🌱:\n1. Nơi xảy ra: Nguyên phân → tế bào sinh dưỡng | Giảm phân → tế bào sinh dục chín.\n2. Kết quả từ 1 tế bào mẹ (2n): Nguyên phân tạo 2 tế bào con GIỐNG HỆT mẹ (2n) | Giảm phân tạo 4 giao tử giảm một nửa NST (n).\n3. Ý nghĩa: Nguyên phân giúp lớn lên & tái tạo mô; Giảm phân tạo sự đa dạng di truyền!",
+      q: "Mẹo phân biệt nguyên phân và giảm phân sao cho dễ nhớ?",
+      a: "Mẹo nhớ nhanh trong 3 dòng cho bạn nè 🌱:\n1. Nơi diễn ra: Nguyên phân ở tế bào sinh dưỡng | Giảm phân ở tế bào sinh dục chín.\n2. Kết quả từ 1 tế bào mẹ (2n): Nguyên phân tạo 2 tế bào con GIỐNG HỆT mẹ (2n) | Giảm phân tạo 4 giao tử giảm một nửa bộ NST (n).\n3. Ý nghĩa: Nguyên phân giúp cơ thể lớn lên & lành vết thương; Giảm phân tạo sự đa dạng cho thế hệ sau!",
       isCode: false
     },
     prompt: {
-      q: "Xem cấu trúc System Prompt thật trong backend/src/controllers/chatbot.controller.js",
+      q: "Xem cấu trúc System Prompt thật của BiopetAI",
       a: `// Trích từ Biology-Learning/backend/src/controllers/chatbot.controller.js
-Bạn là BiopetAI, trợ lý AI trong website học tập Sinh học 10.
+Bạn là BiopetAI, trợ lý AI thông minh trong website học tập Sinh học 10.
 PHONG CÁCH TRẢ LỜI:
 - Luôn hiểu ý người dùng từ câu hỏi tự nhiên, không bắt hỏi lại nếu đã rõ ý chính.
-- Giải thích kỹ, trực quan cho học sinh bằng ví dụ & so sánh đơn giản.
-- Nếu học sinh hiểu sai kiến thức, sửa lại nhẹ nhàng, không máy móc.
+- Giải thích kỹ, dễ hiểu cho học sinh bằng ví dụ & so sánh đơn giản.
+- Nếu học sinh hiểu sai kiến thức, sửa lại nhẹ nhàng, không trả lời máy móc.
 Model: gemini-2.5-flash | temperature: 0.7 | maxOutputTokens: 1500`,
       isCode: true
     }
   },
   en: {
     atp: {
-      q: "Why is ATP called the energy currency of the cell?",
-      a: "Think of it like everyday cash 💡:\nGlucose is like gold bars locked in a vault — high value, but too bulky for instant cellular transactions.\n\n• ATP is pocket cash: breaking its terminal phosphate bond (ATP → ADP) releases immediate usable energy for muscle contraction, active transport & synthesis.\n• Better yet, cells continuously recharge ADP back into ATP via cellular respiration!",
+      q: "Why is ATP called the cellular energy currency?",
+      a: "Think of it like everyday pocket cash 💡:\nGlucose is like a gold bar in a vault — high value, yet too bulky for instant cellular purchases.\n\n• ATP is ready-to-spend cash: snapping its terminal phosphate bond (ATP → ADP) releases immediate energy for muscle contraction, active transport, and synthesis.\n• Even better, cells constantly recharge ADP back into ATP through cellular respiration!",
       isCode: false
     },
     mitosis: {
-      q: "Compare mitosis & meiosis?",
-      a: "3-line memory hook 🌱:\n1. Where: Mitosis = somatic (body) cells | Meiosis = germ (reproductive) cells.\n2. Output from 1 diploid cell (2n): Mitosis → 2 identical (2n) cells | Meiosis → 4 genetically diverse haploid (n) gametes.\n3. Purpose: Mitosis = growth & tissue repair; Meiosis = sexual reproduction & variation!",
+      q: "Easy trick to compare mitosis and meiosis?",
+      a: "Here is a 3-line memory hook 🌱:\n1. Where: Mitosis happens in somatic (body) cells | Meiosis happens in germ (reproductive) cells.\n2. Output from 1 diploid parent (2n): Mitosis yields 2 identical (2n) daughter cells | Meiosis yields 4 unique haploid (n) gametes.\n3. Role: Mitosis drives growth & repair; Meiosis creates genetic diversity!",
       isCode: false
     },
     prompt: {
-      q: "Inspect real System Prompt in backend/src/controllers/chatbot.controller.js",
+      q: "Inspect BiopetAI's real System Prompt",
       a: `// From Biology-Learning/backend/src/controllers/chatbot.controller.js
-Role: BiopetAI — Grade 10 Biology Study Assistant
-BEHAVIORAL RULES:
-- Parse natural, informal student questions without rigid formatting demands.
-- Explain abstract concepts step-by-step using relatable analogies & bullets.
-- Gently correct misconceptions without sounding robotic.
+Role: BiopetAI — Grade 10 Biology Study Companion
+RESPONSE PRINCIPLES:
+- Understand natural, informal student questions without demanding strict phrasing.
+- Break down abstract biology topics using relatable everyday analogies & bullets.
+- Gently correct misconceptions in a warm, non-robotic tone.
 Model: gemini-2.5-flash | temperature: 0.7 | maxOutputTokens: 1500`,
       isCode: true
     }
@@ -481,12 +409,42 @@ const storage = {
     try {
       window.localStorage.setItem(key, val);
     } catch {
-      /* ignore sandbox restrictions */
+      /* ignore restricted storage */
     }
   }
 };
 
 let currentLang = storage.get("nnb_lang") || "vi";
+let chatHistoryKeys = [];
+
+function renderSimulatorChat() {
+  const chatLog = document.getElementById("biopet-chat-log");
+  if (!chatLog) return;
+
+  chatLog.innerHTML = "";
+  const welcomeBubble = document.createElement("div");
+  welcomeBubble.className = "chat-bubble bot";
+  welcomeBubble.textContent = translations[currentLang].simWelcome;
+  chatLog.appendChild(welcomeBubble);
+
+  chatHistoryKeys.forEach((key) => {
+    const entry = biopetSimulatorAnswers[currentLang]?.[key];
+    if (!entry) return;
+
+    const userMsg = document.createElement("div");
+    userMsg.className = "chat-bubble user";
+    userMsg.textContent = entry.q;
+
+    const botMsg = document.createElement("div");
+    botMsg.className = entry.isCode ? "chat-bubble bot code-prompt" : "chat-bubble bot";
+    botMsg.textContent = entry.a;
+
+    chatLog.appendChild(userMsg);
+    chatLog.appendChild(botMsg);
+  });
+
+  chatLog.scrollTop = chatLog.scrollHeight;
+}
 
 function applyLanguage(lang) {
   currentLang = lang === "en" ? "en" : "vi";
@@ -504,10 +462,25 @@ function applyLanguage(lang) {
     }
   });
 
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-aria");
+    if (pack.strings[key]) {
+      el.setAttribute("aria-label", pack.strings[key]);
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-alt");
+    if (pack.strings[key]) {
+      el.setAttribute("alt", pack.strings[key]);
+    }
+  });
+
   document.querySelectorAll("[data-lang-pill]").forEach((pill) => {
     pill.classList.toggle("active", pill.getAttribute("data-lang-pill") === currentLang);
   });
 
+  renderSimulatorChat();
   storage.set("nnb_lang", currentLang);
 }
 
@@ -545,24 +518,6 @@ mainNav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
-/* Interactive Case Study Tabs */
-document.querySelectorAll(".case-tabs").forEach((tabGroup) => {
-  const buttons = tabGroup.querySelectorAll(".case-tab");
-  const parentContent = tabGroup.closest(".showcase-content");
-
-  buttons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const targetId = btn.getAttribute("data-tab-target");
-      buttons.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-
-      parentContent?.querySelectorAll(".case-panel").forEach((panel) => {
-        panel.classList.toggle("active", panel.id === targetId);
-      });
-    });
-  });
-});
-
 /* Interactive Media Frame Switcher */
 document.querySelectorAll(".media-switcher").forEach((switcher) => {
   const buttons = switcher.querySelectorAll(".media-tab");
@@ -582,24 +537,12 @@ document.querySelectorAll(".media-switcher").forEach((switcher) => {
 });
 
 /* BiopetAI Prompt & Chat Simulator */
-const chatLog = document.getElementById("biopet-chat-log");
 document.querySelectorAll(".sim-chip").forEach((chip) => {
   chip.addEventListener("click", () => {
     const key = chip.getAttribute("data-question");
-    const entry = biopetSimulatorAnswers[currentLang]?.[key];
-    if (!entry || !chatLog) return;
-
-    const userMsg = document.createElement("div");
-    userMsg.className = "chat-bubble user";
-    userMsg.textContent = entry.q;
-
-    const botMsg = document.createElement("div");
-    botMsg.className = entry.isCode ? "chat-bubble bot code-prompt" : "chat-bubble bot";
-    botMsg.textContent = entry.a;
-
-    chatLog.appendChild(userMsg);
-    chatLog.appendChild(botMsg);
-    chatLog.scrollTop = chatLog.scrollHeight;
+    if (!key) return;
+    chatHistoryKeys.push(key);
+    renderSimulatorChat();
   });
 });
 
