@@ -391,7 +391,7 @@ code {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(350px, 0.85fr);
   gap: 2.2rem;
-  align-items: stretch;
+  align-items: center;
 }
 
 .hero-main {
